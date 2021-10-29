@@ -9,7 +9,7 @@
   From the *Portfolio Manager* go to *Update prices->Pick online prices to download*. From there check those investments for which you wish to update quote data.
 
 
-* **Money 2005, Money Plus**
+* **Money Plus**
 
   From the *Portfolio Manager* go to *Update prices->Pick quotes to download*. From there check those investments for which you wish to update quote data.
 
