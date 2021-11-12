@@ -2,7 +2,7 @@
 
 ## Money 2004
 
-  From the *Investing* drop-down menu go to *Portfolio->Update prices->Pick prices to download*. From there check those investments for which you wish to update quote data.
+  From the *Investing* drop-down menu go to *Portfolio->Update prices->Pick prices to download*. From there select those securities for which you wish to update quote data.
 
 ## Money 2005
 
