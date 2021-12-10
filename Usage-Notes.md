@@ -1,1 +1,0 @@
-# Yahoo Finance API Quote Source
