@@ -18,10 +18,10 @@
 - 15 May 2020: [msmquote 3.0.0](https://github.com/36bits/msmquote/releases/tag/v3.0.0) released.
 - 14 Nov 2019: [msmquote 2.0.5](https://github.com/36bits/msmquote/releases/tag/v2.0.5) released.
 - 13 Nov 2019: [msmquote 2.0.4](https://github.com/36bits/msmquote/releases/tag/v2.0.4) released.
-- 14 Jun 2019: [msmquote 2.0.3 beta](https://github.com/36bits/msmquote/releases/tag/v2.0.3-beta) released.
-- 22 Jan 2019: [msmquote 2.0.2 beta](https://github.com/36bits/msmquote/releases/tag/v2.0.2-beta) released.
-- 7 Jan 2019: [msmquote 2.0.1 beta](https://github.com/36bits/msmquote/releases/tag/v2.0.1-beta) released.
-- 8 Nov 2018: [msmquote 2.0.0 beta](https://github.com/36bits/msmquote/releases/tag/v2.0.0-beta) released.
-- 18 Oct 2018: [msmquote 1.0.2 beta](https://github.com/36bits/msmquote/releases/tag/v1.0.2-beta) released.
-- 12 Oct 2018: [msmquote 1.0.1 beta](https://github.com/36bits/msmquote/releases/tag/v1.0.1-beta) released.
-- 8 Oct 2018: [msmquote 1.0.0 beta](https://github.com/36bits/msmquote/releases/tag/v1.0.0-beta) released.
+- 14 Jun 2019: [msmquote 2.0.3 beta](https://github.com/36bits/msmquote/releases/tag/2.0.3-beta) released.
+- 22 Jan 2019: [msmquote 2.0.2 beta](https://github.com/36bits/msmquote/releases/tag/2.0.2-beta) released.
+- 7 Jan 2019: [msmquote 2.0.1 beta](https://github.com/36bits/msmquote/releases/tag/2.0.1-beta) released.
+- 8 Nov 2018: [msmquote 2.0.0 beta](https://github.com/36bits/msmquote/releases/tag/2.0.0-beta) released.
+- 18 Oct 2018: [msmquote 1.0.2 beta](https://github.com/36bits/msmquote/releases/tag/1.0.2-beta) released.
+- 12 Oct 2018: [msmquote 1.0.1 beta](https://github.com/36bits/msmquote/releases/tag/1.0.1-beta) released.
+- 8 Oct 2018: [msmquote 1.0.0 beta](https://github.com/36bits/msmquote/releases/tag/1.0.0-beta) released.
