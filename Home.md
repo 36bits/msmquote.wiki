@@ -10,6 +10,7 @@
 - 10 Dec 2021: [msmquote 4.0.0](https://github.com/36bits/msmquote/releases/tag/v4.0.0) released.
 - 10 Mar 2021: [msmquote 3.1.6](https://github.com/36bits/msmquote/releases/tag/v3.1.6) released.
 - 21 Dec 2020: [msmquote 3.1.5](https://github.com/36bits/msmquote/releases/tag/v3.1.5) released.
+- 16 Dec 2020: [msmquote 3.1.5 beta 1](https://github.com/36bits/msmquote/releases/tag/v3.1.5-beta-1) released.
 - 19 Oct 2020: [msmquote 3.1.4](https://github.com/36bits/msmquote/releases/tag/v3.1.4) released.
 - 17 Jun 2020: [msmquote 3.1.3](https://github.com/36bits/msmquote/releases/tag/v3.1.3) released.
 - 4 Jun 2020: [msmquote 3.1.2](https://github.com/36bits/msmquote/releases/tag/v3.1.2) released.
