@@ -4,6 +4,7 @@
 
 # News
 
+- 8 Apr 2022: [msmquote 4.1.1](https://github.com/36bits/msmquote/releases/tag/v4.1.1) released.
 - 13 Jan 2022: [msmquote 4.1.0](https://github.com/36bits/msmquote/releases/tag/v4.1.0) released.
 - 18 Dec 2021: [msmquote 4.0.2](https://github.com/36bits/msmquote/releases/tag/v4.0.2) released.
 - 16 Dec 2021: [msmquote 4.0.1](https://github.com/36bits/msmquote/releases/tag/v4.0.1) released.
