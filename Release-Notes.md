@@ -1,3 +1,25 @@
+# msmquote 4.1.1
+
+## New Features
+* None.
+
+## Other Changes
+* Update java to 17.0.2.
+* Update google-oauth-client-jetty to 1.33.2.
+* Update log4j-core to 2.17.2.
+* Update google-api-services-sheets to v4-rev20220322-1.32.1.
+* Update jackson-databind to 2.13.2.2.
+
+## Bug Fixes
+* None.
+
+## Known Issues
+* Portfolio update timestamp and status line index values are updated in Money 2004 but not in Money 2005 or Money Plus Sunset.
+
+## SHA512 Hash
+
+`2c531bcb5eff194b9bb135b3122deae72c8c30cf5021e316af3d973ffe7131572b9b28bf34178831d7023f8a7a50ec10eb0c5c70771defc23599facb6238ffea  msmquote-4.1.1.zip`
+
 # msmquote 4.1.0
 
 ## New Features
