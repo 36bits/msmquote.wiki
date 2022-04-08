@@ -5,7 +5,7 @@
 
 ## Other Changes
 * Update java to 17.0.2.
-* Update google-oauth-client-jetty to 1.33.1.
+* Update google-oauth-client-jetty to 1.33.2.
 * Update log4j-core to 2.17.2.
 * Update google-api-services-sheets to v4-rev20220322-1.32.1.
 * Update jackson-databind to 2.13.2.2.
