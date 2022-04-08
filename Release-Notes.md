@@ -18,7 +18,7 @@
 
 ## SHA512 Hash
 
-`foo`
+`2c531bcb5eff194b9bb135b3122deae72c8c30cf5021e316af3d973ffe7131572b9b28bf34178831d7023f8a7a50ec10eb0c5c70771defc23599facb6238ffea  msmquote-4.1.1.zip`
 
 # msmquote 4.1.0
 
