@@ -1,3 +1,8 @@
+# Exit Codes
+* `0` Execution completed successfully
+* `1` Execution completed with warnings
+* `2` Execution completed with errors
+
 # Supported Quote Types and Data
 The following quote types and data - where it is provided by the quote source - are currently supported:
 

@@ -17,7 +17,6 @@
 * Portfolio update timestamp and status line index values are updated in Money 2004 but not in Money 2005 or Money Plus Sunset.
 
 ## SHA512 Hash
-
 `2c531bcb5eff194b9bb135b3122deae72c8c30cf5021e316af3d973ffe7131572b9b28bf34178831d7023f8a7a50ec10eb0c5c70771defc23599facb6238ffea  msmquote-4.1.1.zip`
 
 # msmquote 4.1.0
@@ -36,7 +35,6 @@
 * Portfolio update timestamp and status line index values are updated in Money 2004 but not in Money 2005 or Money Plus Sunset.
 
 ## SHA512 Hash
-
 `7ee2cbfbceac86bf0591ad90dd8364cd64d9efa576080893d173499275fde2ee4776c5430ec87cc8846893388700383c32f5a2642eafa1cde79590fa5be66266  msmquote-4.1.0.zip`
 
 # msmquote 4.0.2
