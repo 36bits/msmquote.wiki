@@ -24,7 +24,7 @@ Download the latest **msmquote** [ZIP archive](https://github.com/36bits/msmquot
 Where:
 * `moneyfile.mny` is the Microsoft Money file that you wish to update (the file must not be open in Microsoft Money when **msmquote** is run)
 * `password` is the file password if applicable (use `""` if the file is not password protected)
-* `source` is the source of the quote data (full details of this parameter can be found in the Quote Sources pages of the wiki)
+* `source` is the source of the quote data (full details of this parameter can be found in the quote sources pages: [Yahoo Finance Quote Sources](https://github.com/36bits/msmquote/wiki/Yahoo-Finance-Quote-Sources), [Google Sheets Quote Sources](https://github.com/36bits/msmquote/wiki/Google-Sheets-Quote-Sources))
 
 # News
 [![Total alerts](https://img.shields.io/lgtm/alerts/g/36bits/msmquote.svg?logo=lgtm&logoWidth=18)](https://lgtm.com/projects/g/36bits/msmquote/alerts/) [![Language grade: Java](https://img.shields.io/lgtm/grade/java/g/36bits/msmquote.svg?logo=lgtm&logoWidth=18)](https://lgtm.com/projects/g/36bits/msmquote/context:java)
