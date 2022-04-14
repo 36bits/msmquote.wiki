@@ -1,3 +1,20 @@
+# msmquote 4.1.2
+
+## New Features
+* None.
+
+## Other Changes
+* Update google-oauth-client-jetty to 1.33.3.
+
+## Bug Fixes
+* None.
+
+## Known Issues
+* Portfolio update timestamp and status line index values are updated in Money 2004 but not in Money 2005 or Money Plus Sunset.
+
+## SHA512 Hash
+`foo`
+
 # msmquote 4.1.1
 
 ## New Features
