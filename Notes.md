@@ -3,6 +3,9 @@
 * `1` Execution completed with warnings
 * `2` Execution completed with errors
 
+# Known Issues
+* Portfolio update timestamp and status line index values are displayed correctly in Money 2004 but not in Money 2005 or Money Plus Sunset.
+
 # Supported Quote Types and Data
 The following quote types and data - where it is provided by the quote source - are currently supported:
 
@@ -20,6 +23,3 @@ The Money portfolio status bar index values will be shown as *N/A* unless the co
 * S&P 500 `$US:INX`
 * FTSE 100 `$US:FTSE`
 * NASDAQ Composite `$US:COMPX`
-
-# Known Issues
-* Portfolio update timestamp and status line index values are displayed correctly in Money 2004 but not in Money 2005 or Money Plus Sunset.
