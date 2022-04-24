@@ -5,12 +5,11 @@
 
 ## Other Changes
 * Update google-oauth-client-jetty to 1.33.3.
+* Update google-api-services-sheets to v4-rev20220411-1.32.1.
+* Switch to Microsoft OpenJDK.
 
 ## Bug Fixes
 * None.
-
-## Known Issues
-* Portfolio update timestamp and status line index values are updated in Money 2004 but not in Money 2005 or Money Plus Sunset.
 
 ## SHA512 Hash
 `foo`
