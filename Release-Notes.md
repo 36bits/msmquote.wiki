@@ -30,9 +30,6 @@
 ## Bug Fixes
 * None.
 
-## Known Issues
-* Portfolio update timestamp and status line index values are updated in Money 2004 but not in Money 2005 or Money Plus Sunset.
-
 ## SHA512 Hash
 `2c531bcb5eff194b9bb135b3122deae72c8c30cf5021e316af3d973ffe7131572b9b28bf34178831d7023f8a7a50ec10eb0c5c70771defc23599facb6238ffea  msmquote-4.1.1.zip`
 
@@ -48,9 +45,6 @@
 ## Bug Fixes
 * None.
 
-## Known Issues
-* Portfolio update timestamp and status line index values are updated in Money 2004 but not in Money 2005 or Money Plus Sunset.
-
 ## SHA512 Hash
 `7ee2cbfbceac86bf0591ad90dd8364cd64d9efa576080893d173499275fde2ee4776c5430ec87cc8846893388700383c32f5a2642eafa1cde79590fa5be66266  msmquote-4.1.0.zip`
 
@@ -64,9 +58,6 @@
 
 ## Bug Fixes
 * None.
-
-## Known Issues
-* Portfolio update timestamp and status line index values are updated in Money 2004 but not in Money 2005 or Money Plus Sunset.
 
 ## SHA512 Hash
 `42e748e8f83cd56ca8ba3ec69b6f940d4d2b38197b577e7b4022094433efad9be8e8b89b51d30657468d9cd98fab9751a9c3c59aedd13ce3effd1264d83d3e8b  msmquote-4.0.2.zip`
@@ -83,9 +74,6 @@
 ## Bug Fixes
 * None.
 
-## Known Issues
-* Portfolio update timestamp and status line index values are updated in Money 2004 but not in Money 2005 or Money Plus Sunset.
-
 ## SHA512 Hash
 `2a68e455392a069bcd032ae1d792e2869604a6b8df7987a6d2f229486379b1d28ee367193f0734412aaa48d438d5f0b94f22222e0d72d28df1997d7c35c54c09  msmquote-4.0.1.zip`
 
@@ -100,9 +88,6 @@
 
 ## Bug Fixes
 * None.
-
-## Known Issues
-* Portfolio update timestamp and status line index values are updated in Money 2004 but not in Money 2005 or Money Plus Sunset.
 
 ## SHA512 Hash
 `0eb393dd1aa1cff6d1006372f519ae5fbd5e8bb1a761a14a5335334aa2cad7aeb9ee2b42874323604c219d57fd3c5fa9b1fb07baaf8e13da22b2cf89b70103dd  msmquote-4.0.0.zip`
@@ -123,9 +108,6 @@
 ## Bug Fixes
 * None.
 
-## Known Issues
-* Portfolio update timestamp and status line index values are working in Money 2004 but not in Money 2005 or Money Plus Sunset.
-
 # msmquote 3.1.6
 
 ## New Features
@@ -137,16 +119,10 @@
 * Update jackcess-encrypt to 4.0.1
 * Update java to 11.0.10.
 
-## Known Issues
-* Portfolio update timestamp and status line index values are working in Money 2004 but not in Money 2005 or Money Plus Sunset.
-
 # msmquote 3.1.5
 
 ## Changes
 * Incorporate changes from 3.1.5-beta-1.
-
-## Known Issues
-* Portfolio update timestamp and status line index values are working in Money 2004 but not in Money 2005 or Money Plus Sunset.
 
 # msmquote 3.1.5-beta-1
 
@@ -154,9 +130,6 @@
 * Log4j-core updated to version 2.14.0.
 * Jackson-databind updated to version 2.12.0.
 * Add exchange code for São Paulo stock exchange.
-
-## Known Issues
-* Portfolio update timestamp and status line index values are working in Money 2004 but not in Money 2005 or Money Plus Sunset.
 
 # msmquote 3.1.4
 
@@ -174,9 +147,6 @@
 
 ## Bug Fixes
 * Volumes for GBp quotes were getting the divisor applied - that should never have happened. Fixed.
-
-## Known Issues
-* Portfolio update timestamp and status line index values are working in Money 2004 but not in Money 2005 or Money Plus Sunset.
 
 # msmquote 3.1.2
 
