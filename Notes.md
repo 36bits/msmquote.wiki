@@ -22,4 +22,4 @@ The Money portfolio status bar index values will be shown as *N/A* unless the co
 * NASDAQ Composite `$US:COMPX`
 
 # Known Issues
-* Portfolio update timestamp and status line index values are working in Money 2004 but not in Money 2005 or Money Plus Sunset.
+* Portfolio update timestamp and status line index values are displayed correctly in Money 2004 but not in Money 2005 or Money Plus Sunset.
