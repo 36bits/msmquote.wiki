@@ -20,3 +20,6 @@ The Money portfolio status bar index values will be shown as *N/A* unless the co
 * S&P 500 `$US:INX`
 * FTSE 100 `$US:FTSE`
 * NASDAQ Composite `$US:COMPX`
+
+# Known Issues
+* Portfolio update timestamp and status line index values are working in Money 2004 but not in Money 2005 or Money Plus Sunset.
