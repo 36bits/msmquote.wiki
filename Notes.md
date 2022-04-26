@@ -1,10 +1,17 @@
-# Exit Codes
-* `0` Execution completed successfully
-* `1` Execution completed with warnings
-* `2` Execution completed with errors
+# Supported Microsoft Money Versions
+**msmquote** has been tested with the following versions of Microsoft Money:
+* Microsoft Money Plus Sunset (17.0.120.3817)
+* Microsoft Money 2005 (14.0)
+* Microsoft Money 2004 (12.0)
 
 # Known Issues
 * Portfolio update timestamp and status line index values are displayed correctly in Money 2004 but not in Money 2005 or Money Plus Sunset.
+
+# Exit Codes
+**msmquote** returns the following exit codes:
+* `0` Execution completed successfully
+* `1` Execution completed with warnings
+* `2` Execution completed with errors
 
 # Supported Quote Types and Data
 The following quote types and data - where it is provided by the quote source - are currently supported:
