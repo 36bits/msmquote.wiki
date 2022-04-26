@@ -4,5 +4,5 @@
 [Yahoo Finance Quote Sources](https://github.com/36bits/msmquote/wiki/Yahoo-Finance-Quote-Sources)  
 [Google Sheets Quote Sources](https://github.com/36bits/msmquote/wiki/Google-Sheets-Quote-Sources)
 
-[Notes](https://github.com/36bits/msmquote/wiki/Notes)  
+[Usage Notes](https://github.com/36bits/msmquote/wiki/Usage-Notes)  
 [Release Notes](https://github.com/36bits/msmquote/wiki/Release-Notes)
