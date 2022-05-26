@@ -3,10 +3,15 @@
 ## New Features
 * None.
 
+## Other Enhancements
+* Add http request timeout for Yahoo Finance API, configurable in YahooSource properties file.
+
 ## Other Changes
+* Update java to 17.0.3.
+* Switch to Microsoft OpenJDK.
 * Update google-oauth-client-jetty to 1.33.3.
 * Update google-api-services-sheets to v4-rev20220411-1.32.1.
-* Switch to Microsoft OpenJDK.
+* Update jackson-databind to 2.13.3.
 
 ## Bug Fixes
 * None.
