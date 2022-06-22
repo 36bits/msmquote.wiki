@@ -14,7 +14,7 @@
 * Update jackson-databind to 2.13.3.
 
 ## Bug Fixes
-* None.
+* Fix exchange rates not updating.
 
 ## SHA512 Hash
 `cf28330f7d48ecf473c1e15da5357a01fa9cf11abf4a94952bfbe43eea734c77bb6455953bebb3caed1bec87b8cdf6ee43acb6e72af7683cbdfdceb935ca8e64  msmquote-4.1.2.zip`
