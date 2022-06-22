@@ -9,15 +9,15 @@
 ## Other Changes
 * Update java to 17.0.3.
 * Switch to Microsoft OpenJDK.
-* Update google-oauth-client-jetty to 1.33.3.
-* Update google-api-services-sheets to v4-rev20220411-1.32.1.
+* Update google-oauth-client-jetty to 1.34.1.
+* Update google-api-services-sheets to v4-rev20220606-1.32.1.
 * Update jackson-databind to 2.13.3.
 
 ## Bug Fixes
 * None.
 
 ## SHA512 Hash
-`foo`
+`cf28330f7d48ecf473c1e15da5357a01fa9cf11abf4a94952bfbe43eea734c77bb6455953bebb3caed1bec87b8cdf6ee43acb6e72af7683cbdfdceb935ca8e64  msmquote-4.1.2.zip`
 
 # msmquote 4.1.1
 

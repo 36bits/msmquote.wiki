@@ -5,7 +5,7 @@ Use the following source parameters to update quote data from a Google Sheets sp
 
 For example, the following source parameters will update quote data using the [msmquote sample](https://docs.google.com/spreadsheets/d/12-BAujeX03eIVczuRtdqcMI2K8FokGiFvYc3x6IbiYA/edit?usp=sharing) Google Sheets spreadsheet as the source:
 
-`12-BAujeX03eIVczuRtdqcMI2K8FokGiFvYc3x6IbiYA sample!A1:P16`
+`12-BAujeX03eIVczuRtdqcMI2K8FokGiFvYc3x6IbiYA sample!B1:P16`
 
 You should copy the sample spreadsheet to your own Google Drive and modify as required. You must retain the column header names as in the sample spreadsheet but rows can be changed, added or deleted as necessary.
 
