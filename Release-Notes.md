@@ -3,16 +3,18 @@
 ## New Features
 * None.
 
-## Other Enhancements
-* None.
-
-## Other Changes
-* Update java to 17.0.4.
-* Update google-api-services-sheets to v4-rev20220620-2.0.0.
-* Update log4j-core to 2.18.0.
-
 ## Bug Fixes
 * None.
+
+## Other Changes and Enhancements
+* None.
+
+## Maintenance
+* Update java to 17.0.4.1.
+* Update google-api-services-sheets to v4-rev20220620-2.0.0.
+* Update log4j-core to 2.18.0.
+* Update jackcess to 4.0.2.
+* Update jackson-databind to 2.13.4.
 
 ## SHA512 Hash
 `foo`
@@ -22,18 +24,18 @@
 ## New Features
 * None.
 
-## Other Enhancements
+## Bug Fixes
+* Fix exchange rates not updating.
+
+## Other Changes and Enhancements
 * Add http request timeout for Yahoo Finance API, configurable in YahooSource properties file.
 
-## Other Changes
+## Maintenance
 * Update java to 17.0.3.
 * Switch to Microsoft OpenJDK.
 * Update google-oauth-client-jetty to 1.34.1.
 * Update google-api-services-sheets to v4-rev20220606-1.32.1.
 * Update jackson-databind to 2.13.3.
-
-## Bug Fixes
-* Fix exchange rates not updating.
 
 ## SHA512 Hash
 `cf28330f7d48ecf473c1e15da5357a01fa9cf11abf4a94952bfbe43eea734c77bb6455953bebb3caed1bec87b8cdf6ee43acb6e72af7683cbdfdceb935ca8e64  msmquote-4.1.2.zip`
@@ -43,15 +45,18 @@
 ## New Features
 * None.
 
-## Other Changes
+## Bug Fixes
+* None.
+
+## Other Changes and Enhancements
+* None.
+
+## Maintenance
 * Update java to 17.0.2.
 * Update google-oauth-client-jetty to 1.33.2.
 * Update log4j-core to 2.17.2.
 * Update google-api-services-sheets to v4-rev20220322-1.32.1.
 * Update jackson-databind to 2.13.2.2.
-
-## Bug Fixes
-* None.
 
 ## SHA512 Hash
 `2c531bcb5eff194b9bb135b3122deae72c8c30cf5021e316af3d973ffe7131572b9b28bf34178831d7023f8a7a50ec10eb0c5c70771defc23599facb6238ffea  msmquote-4.1.1.zip`
@@ -61,12 +66,14 @@
 ## New Features
 * Add Google Sheets historical quote data source.
 
-## Other Changes
-* Update log4j-core to 2.17.1.
-* The delimiter character in CSV filenames is now a space rather than an underscore character.
-
 ## Bug Fixes
 * None.
+
+## Other Changes and Enhancements
+* The delimiter character in CSV filenames is now a space rather than an underscore character.
+
+## Maintenance
+* Update log4j-core to 2.17.1.
 
 ## SHA512 Hash
 `7ee2cbfbceac86bf0591ad90dd8364cd64d9efa576080893d173499275fde2ee4776c5430ec87cc8846893388700383c32f5a2642eafa1cde79590fa5be66266  msmquote-4.1.0.zip`
@@ -76,11 +83,14 @@
 ## New Features
 * None.
 
-## Other Changes
-* Update log4j-core to 2.17.0 for Log4Shell vulnerability fix.
-
 ## Bug Fixes
 * None.
+
+## Other Changes and Enhancements
+* None.
+
+## Maintenance
+* Update log4j-core to 2.17.0 for Log4Shell vulnerability fix.
 
 ## SHA512 Hash
 `42e748e8f83cd56ca8ba3ec69b6f940d4d2b38197b577e7b4022094433efad9be8e8b89b51d30657468d9cd98fab9751a9c3c59aedd13ce3effd1264d83d3e8b  msmquote-4.0.2.zip`
@@ -90,12 +100,15 @@
 ## New Features
 * None.
 
-## Other Changes
-* Update log4j-core to 2.16.0 for Log4Shell vulnerability fix.
-* Migrate from Oracle JDK to OpenJDK.
-
 ## Bug Fixes
 * None.
+
+## Other Changes and Enhancements
+* None.
+
+## Maintenance
+* Update log4j-core to 2.16.0 for Log4Shell vulnerability fix.
+* Migrate from Oracle JDK to OpenJDK.
 
 ## SHA512 Hash
 `2a68e455392a069bcd032ae1d792e2869604a6b8df7987a6d2f229486379b1d28ee367193f0734412aaa48d438d5f0b94f22222e0d72d28df1997d7c35c54c09  msmquote-4.0.1.zip`
@@ -105,12 +118,15 @@
 ## New Features
 * Add support for Google Sheets as a quote data source.
 
-## Other Changes
-* Update java to 17.0.1.
-* Update log4j-core to 2.15.0.
-
 ## Bug Fixes
 * None.
+
+## Other Changes and Enhancements
+* None.
+
+## Maintenance
+* Update java to 17.0.1.
+* Update log4j-core to 2.15.0.
 
 ## SHA512 Hash
 `0eb393dd1aa1cff6d1006372f519ae5fbd5e8bb1a761a14a5335334aa2cad7aeb9ee2b42874323604c219d57fd3c5fa9b1fb07baaf8e13da22b2cf89b70103dd  msmquote-4.0.0.zip`
