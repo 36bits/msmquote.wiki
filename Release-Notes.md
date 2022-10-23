@@ -3,32 +3,32 @@
 ## New Features
 * None.
 
-## Bug Fixes
+## Other Changes and Enhancements
 * None.
 
-## Other Changes and Enhancements
+## Bug Fixes
 * None.
 
 ## Maintenance
 * Update java to 17.0.4.1.
-* Update google-api-services-sheets to v4-rev20220620-2.0.0.
-* Update log4j-core to 2.18.0.
+* Update google-api-services-sheets to v4-rev20220927-2.0.0.
+* Update log4j-core to 2.19.0.
 * Update jackcess to 4.0.2.
-* Update jackson-databind to 2.13.4.
+* Update jackson-databind to 2.13.4.2.
 
 ## SHA512 Hash
-`foo`
+`5f5d8b845c8e6038614cfa71dc2dbef92100ed999472b0671698519f0fac5b05067f4682e5a7f71369989362baef04b5589a6c58b37b257b006ed478322c1663  msmquote-4.1.3.zip`
 
 # msmquote 4.1.2
 
 ## New Features
 * None.
 
-## Bug Fixes
-* Fix exchange rates not updating.
-
 ## Other Changes and Enhancements
 * Add http request timeout for Yahoo Finance API, configurable in YahooSource properties file.
+
+## Bug Fixes
+* Fix exchange rates not updating.
 
 ## Maintenance
 * Update java to 17.0.3.
@@ -45,10 +45,10 @@
 ## New Features
 * None.
 
-## Bug Fixes
+## Other Changes and Enhancements
 * None.
 
-## Other Changes and Enhancements
+## Bug Fixes
 * None.
 
 ## Maintenance
@@ -66,11 +66,11 @@
 ## New Features
 * Add Google Sheets historical quote data source.
 
-## Bug Fixes
-* None.
-
 ## Other Changes and Enhancements
 * The delimiter character in CSV filenames is now a space rather than an underscore character.
+
+## Bug Fixes
+* None.
 
 ## Maintenance
 * Update log4j-core to 2.17.1.
@@ -83,10 +83,10 @@
 ## New Features
 * None.
 
-## Bug Fixes
+## Other Changes and Enhancements
 * None.
 
-## Other Changes and Enhancements
+## Bug Fixes
 * None.
 
 ## Maintenance
@@ -100,10 +100,10 @@
 ## New Features
 * None.
 
-## Bug Fixes
+## Other Changes and Enhancements
 * None.
 
-## Other Changes and Enhancements
+## Bug Fixes
 * None.
 
 ## Maintenance
@@ -118,10 +118,10 @@
 ## New Features
 * Add support for Google Sheets as a quote data source.
 
-## Bug Fixes
+## Other Changes and Enhancements
 * None.
 
-## Other Changes and Enhancements
+## Bug Fixes
 * None.
 
 ## Maintenance
