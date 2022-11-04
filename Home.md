@@ -14,7 +14,7 @@ Historical data for a single security can be updated where a quote is available 
 # Getting Started
 Download the latest **msmquote** [ZIP archive](https://github.com/36bits/msmquote/releases) and extract it to a suitable folder on your machine. Then run **msmquote** from the root of the extracted folder using the following command line:
 
-`bin\java -jar msmquote-4.1.3.jar moneyfile.mny password source`
+`bin\java -jar msmquote-4.1.4.jar moneyfile.mny password source`
 
 Where:
 * `moneyfile.mny` is the Microsoft Money file that you wish to update (the file must not be open in Microsoft Money when **msmquote** is run)
@@ -23,6 +23,7 @@ Where:
 
 # News
 
+- d mmm yyyy: [msmquote 4.1.4](https://github.com/36bits/msmquote/releases/tag/v4.1.4) released.
 - 23 Oct 2022: [msmquote 4.1.3](https://github.com/36bits/msmquote/releases/tag/v4.1.3) released.
 - 22 Jun 2022: [msmquote 4.1.2](https://github.com/36bits/msmquote/releases/tag/v4.1.2) released.
 - 8 Apr 2022: [msmquote 4.1.1](https://github.com/36bits/msmquote/releases/tag/v4.1.1) released.
