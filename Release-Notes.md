@@ -11,7 +11,7 @@
 
 ## Maintenance
 * Update java to 17.0.5.
-* Update jackson-databind to 2.14.0.
+* Update jackson-databind to 2.14.1.
 
 ## SHA512 Hash
 `foo`
