@@ -30,3 +30,6 @@ The Money portfolio status bar index values will be shown as *N/A* unless the co
 * S&P 500 `$US:INX`
 * FTSE 100 `$US:FTSE`
 * NASDAQ Composite `$US:COMPX`
+
+# Java Runtime Environment
+The **msmquote** ZIP archive includes the Java Runtime Environment (JRE) needed to run **msmquote**.  There is no requirement to install an additional JRE.

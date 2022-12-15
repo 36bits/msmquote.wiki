@@ -21,9 +21,6 @@ Where:
 * `password` is the file password if applicable (use `""` if the file is not password protected)
 * `source` is the source of the quote data (full details of this parameter can be found in the quote sources pages: [Yahoo Finance Quote Sources](https://github.com/36bits/msmquote/wiki/Yahoo-Finance-Quote-Sources), [Google Sheets Quote Sources](https://github.com/36bits/msmquote/wiki/Google-Sheets-Quote-Sources))
 
-Notes:
-* It is not necessary to install a stand-alone Java Runtime Environment (JRE), as the ZIP archive includes the JRE needed to run **msmquote**.
-
 # News
 
 - 23 Oct 2022: [msmquote 4.1.3](https://github.com/36bits/msmquote/releases/tag/v4.1.3) released.
