@@ -2,25 +2,25 @@
 
 ## Money Plus
 1. From the *Portfolio Manager* go to *Update prices->Pick quotes to download*.
-2. From there check those securities for which you wish to update quote data.
+2. From there, select those securities for which you wish to update quote data.
 
 ## Money 2005
 1. From the *Portfolio Manager* go to *Update prices->Pick online prices to download*.
-2. From there check those securities for which you wish to update quote data.
+2. From there, select those securities for which you wish to update quote data.
 
 ## Money 2004
 1. From the *Investing* drop-down menu go to *Portfolio->Update prices->Pick prices to download*.
-2. From there select those securities for which you wish to update quote data.
+2. From there, select those securities for which you wish to update quote data.
   
 # Select which currency exchange rates to update
 
 ## Money 2005, Money Plus
 1. From the *Tools* drop-down menu go to *Settings->Program Settings->Update Currencies*.
-2. From there check or uncheck *Update exchange rate online* as desired.
+2. From there, check or un-check *Update exchange rate online* as desired.
 
 ## Money 2004
 1. From the *Tools* drop-down menu go to *Options->Currencies*.
-2. From there check or uncheck *Update exchange rate online* as desired.
+2. From there, check or un-check *Update exchange rate online* as desired.
 
 # Remove the country prefix from an investment symbol
 

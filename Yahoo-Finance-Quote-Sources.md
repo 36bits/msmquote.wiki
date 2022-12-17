@@ -22,21 +22,8 @@ For example:
  
 The translation is carried out as a part of the auto-complete URL processing - the symbols in your Money file will not themselves be changed.
 
-### Selecting which Securities to Update
-When using an auto-completed URL you may wish to limit which securities are updated. This can be acheived as follows:
-
-* **Money Plus:** from the *Portfolio Manager* go to *Update prices->Pick quotes to download*. From there check those securities for which you wish to update quote data.
-
-* **Money 2005:** from the *Portfolio Manager* go to *Update prices->Pick online prices to download*. From there check those securities for which you wish to update quote data.
-
-* **Money 2004:** from the *Investing* drop-down menu go to *Portfolio->Update prices->Pick prices to download*. From there select those securities for which you wish to update quote data.
-  
-### Selecting which Exchange Rates to Update
-When using an auto-completed URL you may wish to limit which currencies are updated. This can be acheived as follows:
-
-* **Money 2005, Money Plus:** from the *Tools* drop-down menu go to *Settings->Program Settings->Update Currencies*. From there check or uncheck *Update exchange rate online* as desired.
-
-* **Money 2004:** from the *Tools* drop-down menu go to *Options->Currencies*. From there check or uncheck *Update exchange rate online* as desired.
+### Selecting which Securities and Exchange Rates to Update
+When using an auto-completed URL you may wish to limit which securities and exchange rates are updated; details of how to achieve this are provided on the How To page [here](https://github.com/36bits/msmquote/wiki/How-To#select-which-securities-to-update) and [here](https://github.com/36bits/msmquote/wiki/How-To#select-which-currency-exchange-rates-to-update).
 
 # Yahoo Finance API with User-Completed URL
 You can define your own list of security and currency exchange rate symbols to update after the `symbols=` statement in the source parameter.
