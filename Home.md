@@ -23,7 +23,6 @@ Where:
 
 # News
 
-- d mmm yyyy: [msmquote 4.1.4](https://github.com/36bits/msmquote/releases/tag/v4.1.4) released.
 - 23 Oct 2022: [msmquote 4.1.3](https://github.com/36bits/msmquote/releases/tag/v4.1.3) released.
 - 22 Jun 2022: [msmquote 4.1.2](https://github.com/36bits/msmquote/releases/tag/v4.1.2) released.
 - 8 Apr 2022: [msmquote 4.1.1](https://github.com/36bits/msmquote/releases/tag/v4.1.1) released.
