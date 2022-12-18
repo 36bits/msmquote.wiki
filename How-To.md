@@ -22,7 +22,7 @@
 1. From the *Tools* drop-down menu go to *Options->Currencies*.
 2. From there, check or un-check *Update exchange rate online* as desired.
 
-# Remove the exchange prefix from a Money investment symbol
+# Remove the Money exchange prefix from an investment symbol
 
 ## Money 2005, Money Plus
 1. From the Portfolio Manager right-click on the investment for which you wish to remove the exchange prefix and select *Investment Details*.
