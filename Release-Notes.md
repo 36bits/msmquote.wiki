@@ -1,21 +1,3 @@
-# msmquote 4.1.4
-
-## New Features
-* None.
-
-## Other Changes and Enhancements
-* None.
-
-## Bug Fixes
-* None.
-
-## Maintenance
-* Update java to 17.0.5.
-* Update jackson-databind to 2.14.1.
-
-## SHA512 Hash
-`foo`
-
 # msmquote 4.1.3
 
 ## New Features
