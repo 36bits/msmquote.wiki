@@ -37,7 +37,7 @@ The **msmquote** Yahoo Finance auto-completed URL processing currently translate
 * Great Britain -> `.L`
 * United States -> this is a special case and is translated to an empty suffix
 
-If the country/region for an investment is not yet translated by **msmquote** then you will need to enter the Yahoo Finance symbol yourself into the Money investment symbol field. If the symbol field begins with a Money exchange prefix in the format `XX:` then you will also need to carry out the steps needed to remove the prefix (instructions provided [here](https://github.com/36bits/msmquote/wiki/How-To#remove-the-exchange-prefix-from-a-money-investment-symbol)) in order to enter the Yahoo Finance symbol.
+If the country/region for an investment is not yet translated by **msmquote** then you will need to enter the Yahoo Finance symbol yourself into the Money investment symbol field. If the symbol field begins with a Money exchange prefix in the format `XX:` then you will also need to carry out the steps needed to remove the prefix (instructions provided [here](https://github.com/36bits/msmquote/wiki/How-To#remove-the-money-exchange-prefix-from-an-investment-symbol)) in order to enter the Yahoo Finance symbol.
 
 Please feel free to request the addition of a country/region value translation through one of the **msmquote** [support channels](https://github.com/36bits/msmquote/wiki/How-To#get-support).
 
