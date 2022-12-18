@@ -28,14 +28,19 @@
 1. From the Portfolio Manager right-click on the investment for which you wish to remove the country prefix and select *Investment Details*.
 2. In the *Symbol:* field, overtype the country prefix with any other prefix, for example if the prefix is `US` then you could overtype with `GB`. You must also make a change to the symbol part of the field at the same time, for example by adding the appropriate Yahoo Finance exchange suffix.
 3. Click on the *Comment:* field.
-3. You will then be prompted as to whether you want to change the country/region for the investment: select *No*.
-4. The country prefix will revert to the original prefix but it will have been removed from in the underlying record for that investment. The investment symbol will reflect the change made in step 2.
-5. Click *Done*.
+4. You will then be prompted as to whether you want to change the country/region for the investment: select *No*.
+5. The country prefix will revert to the original prefix but it will have been removed from in the underlying record for that investment. The investment symbol will reflect the change made in step 2.
+6. Click *Done*.
 
 ## Money 2004
 1. From a portfolio view, right-click on the investment for which you wish to remove the country prefix and select *See Details*.
 2. In the *Symbol:* field, overtype the country prefix with any other prefix, for example if the prefix is `US` then you could overtype with `GB`. You must also make a change to the symbol part of the field at the same time, for example by adding the appropriate Yahoo Finance exchange suffix.
 3. Click on the *Comment:* field.
-3. You will then be prompted as to whether you want to change the country/region for the investment: select *No*.
-4. The country prefix will now show as removed and the investment symbol will reflect the change made in step 2.
-5. Click *Done*.
+4. You will then be prompted as to whether you want to change the country/region for the investment: select *No*.
+5. The country prefix will now show as removed and the investment symbol will reflect the change made in step 2.
+6. Click *Done*.
+
+# Get support
+* [E-mail](mailto:msm@pueblo.co.uk)
+* [Telegram](https://t.me/thirtysixbits)
+* [Google Groups](https://groups.google.com/g/microsoft-money) (public forum)
