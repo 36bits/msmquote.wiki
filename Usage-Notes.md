@@ -4,9 +4,6 @@
 * Microsoft Money 2005 (14.0)
 * Microsoft Money 2004 (12.0)
 
-# Known Issues
-* Portfolio update timestamp and status line index values are displayed correctly in Money 2004 but not in Money 2005 or Money Plus Sunset.
-
 # Exit Codes
 **msmquote** returns the following exit codes:
 * `0` Execution completed successfully
@@ -31,16 +28,21 @@ The Money portfolio status bar index values will be shown as *N/A* unless the co
 * FTSE 100 `$US:FTSE`
 * NASDAQ Composite `$US:COMPX`
 
-# Country/Region Code Translation
-The following Money country/region codes are currently translated to the corresponding Yahoo Finance exchange suffixes when using the auto-completed URL quote source:
+# Investment Country/Region
+The **msmquote** Yahoo Finance auto-completed URL processing currently translates the following Money investment country/region values to these Yahoo Finance exchange suffixes:
 
-* `BR:` -> `.SA`
-* `CA:` -> `.TO`
-* `FR:` -> `.PA`
-* `GB:` -> `.L`
-* `US:` is a special case and is translated to an empty string
+* Brazil -> `.SA`
+* Canada -> `.TO`
+* France -> `.PA`
+* Great Britain -> `.L`
+* United States -> this is a special case and is translated to an empty suffix
 
-Please e-mail msm@pueblo.co.uk to request support for additional translations. Instructions are provided [here](https://github.com/36bits/msmquote/wiki/How-To#remove-the-country-prefix-from-an-investment-symbol) on how to remove the country/region code from a symbol in the case of a country/region code that is not currently translated.
+If the country/region for an investment is not yet translated by **msmquote** then you will need to enter the Yahoo Finance symbol yourself into the Money investment symbol field. If the symbol field begins with a Money exchange prefix in the format `XX:` then you will also need to carry out the steps needed to remove the prefix (instructions provided [here](https://github.com/36bits/msmquote/wiki/How-To#remove-the-exchange-prefix-from-a-money-investment-symbol)) in order to enter the Yahoo Finance symbol.
+
+Please feel free to request the addition of a country/region value translation through one of the **msmquote** [support channels](https://github.com/36bits/msmquote/wiki/How-To#get-support).
 
 # Java Runtime Environment
 The **msmquote** ZIP archive includes the Java Runtime Environment (JRE) needed to run **msmquote**.  There is no requirement to install an additional JRE.
+
+# Known Issues
+* Portfolio update timestamp and status line index values are displayed correctly in Money 2004 but not in Money 2005 and later versions.

@@ -10,7 +10,7 @@ To display a list of the symbols generated from your Money file **without** upda
 `https://query2.finance.yahoo.com/v7/finance/quote?symbols=?`
 
 ### Symbol Translation
-Where symbols are found in your Money file that are not in the Yahoo Finance format, **msmquote** will attempt to translate them into their Yahoo Finance equivalents based on the symbol and its associated country.
+Where symbols are found in your Money file that are not in the Yahoo Finance format, **msmquote** will attempt to translate them into their Yahoo Finance equivalents based on the symbol and, where necessary, its associated country/region value.
   
 For example:
   
