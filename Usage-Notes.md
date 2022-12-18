@@ -31,5 +31,16 @@ The Money portfolio status bar index values will be shown as *N/A* unless the co
 * FTSE 100 `$US:FTSE`
 * NASDAQ Composite `$US:COMPX`
 
+# Country/Region Code Translation
+The following Money country/region codes are currently translated to the corresponding Yahoo Finance exchange suffixes when using the auto-completed URL quote source:
+
+* `BR:` -> `.SA`
+* `CA:` -> `.TO`
+* `FR:` -> `.PA`
+* `GB:` -> `.L`
+* `US:` is a special case and is translated to an empty string
+
+Please e-mail msm@pueblo.co.uk to request support for additional translations. Instructions are provided [here](https://github.com/36bits/msmquote/wiki/How-To#remove-the-country-prefix-from-an-investment-symbol) on how to remove the country/region code from a symbol in the case of a country/region code that is not currently translated.
+
 # Java Runtime Environment
 The **msmquote** ZIP archive includes the Java Runtime Environment (JRE) needed to run **msmquote**.  There is no requirement to install an additional JRE.
