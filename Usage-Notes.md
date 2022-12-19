@@ -31,10 +31,13 @@ The Money portfolio status bar index values will be shown as *N/A* unless the co
 # Investment Country/Region
 The **msmquote** Yahoo Finance auto-completed URL processing currently translates the following Money investment country/region values to these Yahoo Finance exchange suffixes:
 
+* Belgium -> `.BR`
 * Brazil -> `.SA`
 * Canada -> `.TO`
 * France -> `.PA`
+* Germany -> `.F`
 * Great Britain -> `.L`
+* Switzerland -> `.SW`
 * United States -> this is a special case and is translated to an empty suffix
 
 If the country/region for an investment is not yet translated by **msmquote** then you will need to enter the Yahoo Finance symbol yourself into the Money investment symbol field. If the symbol field begins with a Money exchange prefix in the format `XX:` then you will also need to carry out the steps needed to remove the prefix (instructions provided [here](https://github.com/36bits/msmquote/wiki/How-To#remove-the-money-exchange-prefix-from-an-investment-symbol)) in order to enter the Yahoo Finance symbol.

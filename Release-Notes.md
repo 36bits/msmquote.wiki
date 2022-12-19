@@ -4,7 +4,7 @@
 * None.
 
 ## Other Changes and Enhancements
-* Add country/region Money exchange code translation for Germany and Switzerland.
+* Add country/region Money exchange code translation for Belgium, Germany and Switzerland.
 
 ## Bug Fixes
 * None.
