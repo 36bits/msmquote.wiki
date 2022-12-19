@@ -37,6 +37,7 @@ The **msmquote** Yahoo Finance auto-completed URL processing currently translate
 * France -> `.PA`
 * Germany -> `.F`
 * Great Britain -> `.L`
+* South Africa -> `.JO`
 * Switzerland -> `.SW`
 * United States -> this is a special case and is translated to an empty suffix
 
