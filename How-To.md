@@ -43,4 +43,4 @@
 # Get support
 * [E-mail](mailto:msm@pueblo.co.uk)
 * [Telegram](https://t.me/thirtysixbits)
-* [Google Groups](https://groups.google.com/g/microsoft-money) (public forum)
+* [Google Groups Microsoft Money group](https://groups.google.com/g/microsoft-money)
