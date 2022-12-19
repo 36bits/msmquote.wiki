@@ -4,7 +4,7 @@
 * None.
 
 ## Other Changes and Enhancements
-* Add country/region code exchange translation support for `CH:` and `DE:`.
+* Add country/region Money exchange code translation for Germany and Switzerland.
 
 ## Bug Fixes
 * None.
