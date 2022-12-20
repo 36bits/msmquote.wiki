@@ -41,6 +41,7 @@
 6. Click *Done*.
 
 # Get support
-* [E-mail](mailto:msm@pueblo.co.uk)
-* [Telegram](https://t.me/thirtysixbits)
+* jonathan&#8203;@pueblo.co.uk on [Google Chat](https://chat.google.com)
+* [E-mail](mailto:jonathan@pueblo.co.uk)
+* [GitHub Issues](https://github.com/36bits/msmquote/issues)
 * [Google Groups Microsoft Money group](https://groups.google.com/g/microsoft-money)
