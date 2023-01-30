@@ -1,5 +1,5 @@
-# Yahoo Finance API with Auto-Completed URL
-Use the following source parameter to update quote data using a list of security and currency exchange rate symbols generated automatically from your Money file: 
+# Yahoo Finance API with Auto-Generated URL (Default)
+If the source parameter is omitted or the source parameter below is supplied, then **msmquote** will update quote data using a list of security and currency exchange rate symbols generated automatically from your Money file.
 
 `https://query2.finance.yahoo.com/v7/finance/quote?symbols=`
 
@@ -9,23 +9,25 @@ To display a list of the symbols generated from your Money file **without** upda
 
 `https://query2.finance.yahoo.com/v7/finance/quote?symbols=?`
 
-### Symbol Translation
-Where symbols are found in your Money file that are not in the Yahoo Finance format, **msmquote** will attempt to translate them into their Yahoo Finance equivalents based on the symbol and, where necessary, its associated country/region value.
+### Automatic Yahoo Finance Symbol Generation
+Where a symbol is found in your Money file that is not in the Yahoo Finance format, **msmquote** will attempt to generate its Yahoo Finance equivalent based on the Money symbol and its associated *Country/Region* value.
   
-For example:
-  
-- `TSCO` with *Country/Region* set to *Great Britain* will be translated to `TSCO.L`
-- `FR:CA` with *Country/Region* set to *France* will be translated to `CA.PA` 
-- `CA` with *Country/Region* set to *France* will be translated to `CA.PA`
-- `US:WMT` with *Country/Region* set to *United States* will be translated to `WMT`
-- `WMT` with *Country/Region* set to *United States* will be unchanged and remain `WMT`
+Examples:
+
+Money symbol|Country/Region|Generated symbol
+-|-|-
+TSCO|Great Britain|TSCO.L
+FR:CA|France|CA.PA
+CA|France|CA.PA
+US:WMT|United States|WMT
+WMT|United States|WMT
  
-The translation is carried out as a part of the auto-complete URL processing - the symbols in your Money file will not themselves be changed.
+The symbol itself in your Money file will remain unchanged.
 
 ### Selecting which Securities and Exchange Rates to Update
-When using an auto-completed URL you may wish to limit which securities and exchange rates are updated; details of how to achieve this are provided on the How To page [here](https://github.com/36bits/msmquote/wiki/How-To#select-which-securities-to-update) and [here](https://github.com/36bits/msmquote/wiki/How-To#select-which-currency-exchange-rates-to-update).
+When using an auto-generated URL you may wish to limit which securities and exchange rates are updated; details of how to achieve this are provided on the How To page [here](https://github.com/36bits/msmquote/wiki/How-To#select-which-securities-to-update) and [here](https://github.com/36bits/msmquote/wiki/How-To#select-which-currency-exchange-rates-to-update).
 
-# Yahoo Finance API with User-Completed URL
+# Yahoo Finance API with User-Generated URL
 You can define your own list of security and currency exchange rate symbols to update after the `symbols=` statement in the source parameter.
 
 For example, the following source parameter will update quota data for Walmart Inc., Tesco PLC, Carrefour SA, the FTSE-100 index and the Pound Sterling/Euro exchange rate:

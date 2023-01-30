@@ -4,17 +4,20 @@
 * None.
 
 ## Other Changes and Enhancements
-* Add country/region Money exchange code translation for Belgium, Germany, South Africa and Switzerland.
+* Automatic Yahoo Finance exchange suffix addition is now supported for these Money country/regions: Belgium, Germany, South Africa and Switzerland.
+* The Portfolio Manager *Last updated* column now displays the hour and minute of the quote data timestamp (Money 2005 and later versions).
+* If no quote source parameter is supplied on the command line, **msmquote** will now default to using the Yahoo Finance auto-generated quote source.
 
 ## Bug Fixes
 * None.
 
 ## Maintenance
-* Update java to 17.0.5.
-* Update jackson-databind to 2.14.1.
+* Update java to 17.0.6.
+* Update jackson-databind to 2.14.2.
+* Update msmcore to 1.0.1.
 
 ## SHA512 Hash
-`foo`
+`924e8402591435ef6ddfb218a32498bc43d27a24226b30ef9977f9ea7f9d0703eacd991594f1646956694a465477051ca6ba3e0e142de2e2bd06bcb390b4a5b5  msmquote-4.1.4.zip`
 
 # msmquote 4.1.3
 
