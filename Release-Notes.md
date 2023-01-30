@@ -4,7 +4,7 @@
 * None.
 
 ## Other Changes and Enhancements
-* Automatic Yahoo Finance exchange suffix addition is now supported for these Money country/regions: Belgium, Germany, South Africa and Switzerland.
+* Automatic addition of the Yahoo Finance exchange suffix is now supported for these Money country/regions: Belgium, Germany, South Africa and Switzerland.
 * The Portfolio Manager *Last updated* column now displays the hour and minute of the quote data timestamp (Money 2005 and later versions).
 * If no quote source parameter is supplied on the command line, **msmquote** will now default to using the Yahoo Finance auto-generated quote source.
 
