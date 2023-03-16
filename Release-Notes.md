@@ -1,3 +1,21 @@
+# msmquote 4.1.5
+
+## New Features
+* None.
+
+## Other Changes and Enhancements
+* None.
+
+## Bug Fixes
+* None.
+
+## Maintenance
+* Update java to 17.0.x.
+* Update google-api-services-sheets to v4-rev20230227-2.0.0.
+
+## SHA512 Hash
+`foo'
+
 # msmquote 4.1.4
 
 ## New Features
