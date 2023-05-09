@@ -4,17 +4,19 @@
 * None.
 
 ## Other Changes and Enhancements
-* None.
+* Support added for obtaining quote data from multiple Yahoo Finance API base URLs: if an endpoint returns an error response then the next base URL is tried.
 
 ## Bug Fixes
 * None.
 
 ## Maintenance
-* Update java to 17.0.x.
+* Update java to 17.0.7.
 * Update google-api-services-sheets to v4-rev20230227-2.0.0.
+* Update jackson-databind to 2.15.0.
+* Update msmcore to 1.0.2.
 
 ## SHA512 Hash
-`foo'
+`c2ba8b982ed3016444bc28f616bed16eed0be31e01b4b342e32e33bc3afbc3aa94f436aef3afe9d0f23e959d611ea646ebc9e30b3cd8ee47b731fa3d1b31b59a  msmquote-4.1.5.zip`
 
 # msmquote 4.1.4
 
