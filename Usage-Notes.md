@@ -7,9 +7,9 @@
 # Exit Codes
 **msmquote** returns the following exit codes:
 * `0` Execution completed successfully;
-* `1` Execution completed successfully, some updates skipped;
-* `2` Execution completed with warnings;
-* `3` Execution completed with errors.
+* `1` Execution completed with warnings;
+* `2` Execution completed with errors;
+* `3` Execution terminated with critical errors.
 
 # Supported Quote Types and Data
 The following quote types and data - where it is provided by the quote source - are currently supported:
