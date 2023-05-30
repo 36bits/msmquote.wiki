@@ -1,3 +1,21 @@
+# msmquote 4.1.6
+
+## New Features
+* None.
+
+## Other Changes and Enhancements
+* Add support for the crumb functionality that is now required to access the Yahoo Finance API.
+
+## Bug Fixes
+* None.
+
+## Maintenance
+* Update jackson-databind to 2.15.1.
+* Update msmcore to 1.0.3.
+
+## SHA512 Hash
+`a69bce86c982ae15645e0f33bf8a3b0a2d3ec9d4fbf70bdca66da5c429c5b9ff4d673b1c7389098432d45ea14b13cf96d3995b895015e38817d6b37e63f5a038  msmquote-4.1.6.zip`
+
 # msmquote 4.1.5
 
 ## New Features
