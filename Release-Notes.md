@@ -1,3 +1,20 @@
+# msmquote 4.1.7
+
+## New Features
+* None.
+
+## Other Changes and Enhancements
+*  Automatic addition of the Yahoo Finance exchange suffix is now supported for these Money country/regions: Netherlands, Italy, Ireland.
+
+## Bug Fixes
+* None.
+
+## Maintenance
+* None.
+
+## SHA512 Hash
+`1e7d836adbf3fe8d5ec3169ec14ed8e51f1d10556b1c347edbdbdf114098f855dd9d81b7534460807bd3a5851ba26041033a40b1b91d204ae0907002577586c5  msmquote-4.1.7.zip`
+
 # msmquote 4.1.6
 
 ## New Features
