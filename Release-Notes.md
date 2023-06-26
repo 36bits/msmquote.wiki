@@ -4,6 +4,23 @@
 * None.
 
 ## Other Changes and Enhancements
+* None.
+
+## Bug Fixes
+* Fix distinction between `GBP` and `GBp` currency codes in Yahoo Finance quotes.
+
+## Maintenance
+* None.
+
+## SHA512 Hash
+`6617e2838b7366ead3219af47c1e423ea5ffa42fd9a459e7af42ee841a2bd0585337720c569d587596c05543879399905fa8528f98846352726f1f988337bdf5  msmquote-4.1.8.zip`
+
+# msmquote 4.1.7
+
+## New Features
+* None.
+
+## Other Changes and Enhancements
 *  Automatic addition of the Yahoo Finance exchange suffix is now supported for these Money country/regions: Netherlands, Italy, Ireland.
 
 ## Bug Fixes

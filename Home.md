@@ -22,6 +22,7 @@ Where:
 * `source` is the source of the quote data (full details of this parameter can be found in the quote sources pages: [Yahoo Finance Quote Sources](https://github.com/36bits/msmquote/wiki/Yahoo-Finance-Quote-Sources), [Google Sheets Quote Sources](https://github.com/36bits/msmquote/wiki/Google-Sheets-Quote-Sources)). **msmquote** will default to using the Yahoo Finance auto-generated quote source if the `source` parameter is omitted.
 
 # News
+- 26 Jun 2023: [msmquote 4.1.8](https://github.com/36bits/msmquote/releases/tag/v4.1.8) released.
 - 7 Jun 2023: [msmquote 4.1.7](https://github.com/36bits/msmquote/releases/tag/v4.1.7) released.
 - 30 May 2023: [msmquote 4.1.6](https://github.com/36bits/msmquote/releases/tag/v4.1.6) released.
 - 9 May 2023: [msmquote 4.1.5](https://github.com/36bits/msmquote/releases/tag/v4.1.5) released.
