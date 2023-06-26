@@ -1,4 +1,4 @@
-# msmquote 4.1.7
+# msmquote 4.1.8
 
 ## New Features
 * None.
