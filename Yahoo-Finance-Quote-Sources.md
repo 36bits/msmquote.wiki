@@ -16,7 +16,7 @@ Examples:
 
 Money symbol|Country/Region|Generated symbol
 -|-|-
-TSCO|Great Britain|TSCO.L
+TSCO|United Kingdom|TSCO.L
 FR:CA|France|CA.PA
 CA|France|CA.PA
 US:WMT|United States|WMT

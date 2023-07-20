@@ -3,9 +3,9 @@ Use the following source parameters to update quote data from a Google Sheets sp
 
 `spreadsheetID range`
 
-For example, the following source parameters will update quote data using the [msmquote sample](https://docs.google.com/spreadsheets/d/12-BAujeX03eIVczuRtdqcMI2K8FokGiFvYc3x6IbiYA/edit?usp=sharing) Google Sheets spreadsheet as the source:
+For example, the following source parameters will update quote data using the [msmquote sample](https://docs.google.com/spreadsheets/d/1ZKAT1tqY5dPTeEoAiRMwKPsET3xresyFZiDUtsyy-io/edit?usp=sharing) Google Sheets spreadsheet as the source:
 
-`12-BAujeX03eIVczuRtdqcMI2K8FokGiFvYc3x6IbiYA sample!B1:P16`
+`1ZKAT1tqY5dPTeEoAiRMwKPsET3xresyFZiDUtsyy-io sample!B1:Q17`
 
 You should copy the sample spreadsheet to your own Google Drive and modify as required. You must retain the column header names as in the sample spreadsheet but rows can be changed, added or deleted as necessary.
 
@@ -14,14 +14,15 @@ Use the following source parameters to update historical quote data for a single
 
 `spreadsheetID "range"`
 
-The sheet name within the `range` paramater must be in the format `"hist symbol quotetype"`, where:
-- `hist` is a fixed string 
-- `symbol` matches the symbol in your Money file that you wish to update
+The sheet name within the `range` parameter must be in the format `"hist symbol currency quotetype"`, where:
+- `hist` is a fixed string;
+- `symbol` matches the symbol in your Money file that you wish to update;
+- `currency` is the currency of the quote data;
 - `quotetype` is the quote type, currently one of `EQUITY`, `ETF`, `BOND`, `INDEX` or `MUTUALFUND`.       
 
-For example, the following source parameters will update historical quote data for the equity symbol `TSCO.L` using the [msmquote sample](https://docs.google.com/spreadsheets/d/12-BAujeX03eIVczuRtdqcMI2K8FokGiFvYc3x6IbiYA/edit?usp=sharing) Google Sheets spreadsheet as the source:
+For example, the following source parameters will update historical quote data for the equity symbol `TSCO.L` using the [msmquote sample](https://docs.google.com/spreadsheets/d/1ZKAT1tqY5dPTeEoAiRMwKPsET3xresyFZiDUtsyy-io/edit?usp=sharing) Google Sheets spreadsheet as the source:
 
-`12-BAujeX03eIVczuRtdqcMI2K8FokGiFvYc3x6IbiYA "hist TSCO.L EQUITY!C1:D253"`
+`1ZKAT1tqY5dPTeEoAiRMwKPsET3xresyFZiDUtsyy-io "hist TSCO.L GBX EQUITY!C1:D124"`
 
 You should copy the sample spreadsheet to your own Google Drive and modify as required. You must retain the column header names as in the sample spreadsheet but rows can be changed, added or deleted as necessary.
 

@@ -1,3 +1,24 @@
+# msmquote 4.2.0
+
+## New Features
+* None.
+
+## Other Changes and Enhancements
+* Automatic addition of the Yahoo Finance exchange suffix is now supported for all Money country/regions where there is an equivalent Yahoo Finance exchange. See [here](https://github.com/36bits/msmquote/wiki/Usage-Notes#automatic-yahoo-finance-exchange-suffix-addition) for the full list.
+* Automatic detection and adjustment of quotes denominated in minor currency units (1/100ths), eg. pence, cents, etc.
+
+## Bug Fixes
+* Fix for "Too Many Requests" response to Yahoo Finance API crumb request.
+
+## Maintenance
+* Update java to 17.0.8.
+* Update jackson-databind to 2.15.2.
+* Update google-api-services-sheets to v4-rev20230526-2.0.0.
+* Update msmcore to 2.0.0.
+
+## SHA512 Hash
+`55dbeea828a2ff3f3f29108339776eca77d4c5946aca80d901cca4e180b7cdcf892e42365f254dbf2cce7b171fd971c90e00d9463c3ee1aad7c3252bc8d28bff  msmquote-4.2.0.zip`
+
 # msmquote 4.1.8
 
 ## New Features
