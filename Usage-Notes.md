@@ -12,7 +12,7 @@
 * `3` Execution terminated with critical errors.
 
 # Supported Quote Types and Data
-The following quote types and data - where it is provided by the quote source - are currently supported:
+The following quote types and data - where they are provided by the quote source - are currently supported:
 
 ||Price|Open|High|Low|Volume|Day change|52 week high|52 week low|Bid|Ask|Capitalisation|Shares outstanding|PE|Dividend yield|Exchange rate
 -|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
@@ -38,22 +38,59 @@ The Yahoo Finance auto-generated quote source currently supports the automatic a
 
 Country/Region|Yahoo Finance exchange suffix
 -|-
+Argentina|.BA
+Austria|.VI
+Australia|.AX
 Belgium|.BR
 Brazil|.SA
 Canada|.TO
+Chile|.SN
+China|.SS
+Czech Republic|.PR
+Denmark|.CO
+Egypt|.CA
+Estonia|.TL
+Finland|.HE
 France|.PA
 Germany|.F
-Great Britain|.L
+Greece|.AT
+Hong Kong|.HK
+Hungary|.BD
+Iceland|.IC
+India|.BO
+Indonesia|.JK
 Ireland|.IR
+Israel|.TA
 Italy|.MI
+Japan|.T
+Kuwait|.KW
+Latvia|.RG
+Lithuania|.VS
+Malaysia|.KL
+Mexico|.MX
 Netherlands|.AS
+New Zealand|.NZ
+Norway|.OL
+Philippines|.PS
+Poland|.WA
+Portugal|.LS
+Qatar|.QA
+Republic of Korea|.KS
+Saudi Arabia|.SAU
+Singapore|.SI
 South Africa|.JO
+Spain|.MC
+Sweden|.ST
 Switzerland|.SW
+Taiwan|.TW
+Thailand|.BK
+Turkey|.IS
+United Kingdom|.L
 United States|No suffix is added
+UAE|.AE
+Venezuela|.CR
 
-If the automatic addition of the Yahoo Finance exchange suffix is not yet supported by **msmquote** then you will need to enter the Yahoo Finance symbol yourself into the Money investment symbol field. If the symbol field begins with a Money exchange prefix in the format `XX:` then you will also need to carry out the steps needed to remove the prefix (instructions provided [here](https://github.com/36bits/msmquote/wiki/How-To#remove-the-money-exchange-prefix-from-an-investment-symbol)) in order to enter the Yahoo Finance symbol.
-
-Please feel free to request support for additional country/region values using one of the **msmquote** [support channels](https://github.com/36bits/msmquote/wiki/How-To#get-support).
+If the automatic addition of the Yahoo Finance exchange suffix is not supported by **msmquote** then you will need to enter the Yahoo Finance symbol yourself into the Money investment symbol field. If the symbol field begins with a Money exchange prefix in the format `XX:` then you will also need to carry out the steps needed to remove the prefix (instructions provided [here](https://github.com/36bits/msmquote/wiki/How-To#remove-the-money-exchange-prefix-from-an-investment-symbol)) in order to enter the Yahoo Finance symbol.
 
 # Java Runtime Environment
 The **msmquote** ZIP archive includes the Java Runtime Environment (JRE) needed to run **msmquote**.  There is no requirement to install an additional JRE.
