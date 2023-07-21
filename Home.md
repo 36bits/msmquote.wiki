@@ -20,7 +20,11 @@ Where:
 * `moneyfile.mny` is the Microsoft Money file that you wish to update (the file must not be open in Microsoft Money when **msmquote** is run);
 * `password` is the file password if applicable (use `""` if the file is not password protected).
 
-**msmquote** defaults to using the Yahoo Finance auto-generated quote source. For details of how to use other quote sources please see the [Yahoo Finance Quote Sources](https://github.com/36bits/msmquote/wiki/Yahoo-Finance-Quote-Sources) and [Google Sheets Quote Sources](https://github.com/36bits/msmquote/wiki/Google-Sheets-Quote-Sources) pages.
+**msmquote** defaults to using the Yahoo Finance auto-generated quote source. To use other quote sources add a source parameter to the command line as follows:
+
+`bin\java -jar msmquote-4.2.0.jar moneyfile.mny password source`
+
+For full details of the source parameter to use for other quote sources please see the [Yahoo Finance Quote Sources](https://github.com/36bits/msmquote/wiki/Yahoo-Finance-Quote-Sources) and [Google Sheets Quote Sources](https://github.com/36bits/msmquote/wiki/Google-Sheets-Quote-Sources) pages.
 
 # News
 - 20 Jul 2023: [msmquote 4.2.0](https://github.com/36bits/msmquote/releases/tag/v4.2.0) released.
