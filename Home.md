@@ -24,7 +24,7 @@ Where:
 
 `bin\java -jar msmquote-4.2.0.jar moneyfile.mny password source`
 
-For full details of the source parameter to use for other quote sources please see the [Yahoo Finance Quote Sources](https://github.com/36bits/msmquote/wiki/Yahoo-Finance-Quote-Sources) and [Google Sheets Quote Sources](https://github.com/36bits/msmquote/wiki/Google-Sheets-Quote-Sources) pages.
+For full details of how to use the source parameter please see the [Yahoo Finance Quote Sources](https://github.com/36bits/msmquote/wiki/Yahoo-Finance-Quote-Sources) and [Google Sheets Quote Sources](https://github.com/36bits/msmquote/wiki/Google-Sheets-Quote-Sources) pages.
 
 # News
 - 20 Jul 2023: [msmquote 4.2.0](https://github.com/36bits/msmquote/releases/tag/v4.2.0) released.
