@@ -42,6 +42,6 @@
 
 # Get support
 * jonathan&#8203;@pueblo.co.uk on [Google Chat](https://chat.google.com)
+* Issues on [GitHub](https://github.com/36bits/msmquote/issues)
+* Microsoft Money group on [Google Groups](https://groups.google.com/g/microsoft-money)
 * [E-mail](mailto:jonathan@pueblo.co.uk)
-* [GitHub Issues](https://github.com/36bits/msmquote/issues)
-*  Microsoft Money group on [Google Groups](https://groups.google.com/g/microsoft-money)
