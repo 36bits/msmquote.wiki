@@ -9,7 +9,7 @@
 * `0` Execution completed successfully;
 * `1` Execution completed with warnings;
 * `2` Execution completed with errors;
-* `3` Execution terminated with critical errors.
+* `3` Execution terminated with fatal errors.
 
 # Supported Quote Types and Data
 The following quote types and data - where they are provided by the quote source - are currently supported:
