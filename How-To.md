@@ -41,5 +41,5 @@
 6. Click *Done*.
 
 # Get support
-* [Issues](https://github.com/36bits/msmquote/issues) or [Discussions](https://github.com/36bits/msmquote/discussions) on GitHub
-* [Microsoft Money group](https://groups.google.com/g/microsoft-money) on Google Groups
+* Open an [issue](https://github.com/36bits/msmquote/issues) or start a [discussion](https://github.com/36bits/msmquote/discussions) on GitHub.
+* Start a conversation on the [Microsoft Money group](https://groups.google.com/g/microsoft-money) on Google Groups.
