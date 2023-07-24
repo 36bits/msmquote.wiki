@@ -42,4 +42,4 @@
 
 # Get support
 * Open an [issue](https://github.com/36bits/msmquote/issues) or start a [discussion](https://github.com/36bits/msmquote/discussions) on GitHub.
-* Start a conversation on the [Microsoft Money group](https://groups.google.com/g/microsoft-money) on Google Groups.
+* Start a conversation in the [Microsoft Money group](https://groups.google.com/g/microsoft-money) on Google Groups.
