@@ -3,9 +3,17 @@
 * Patch updates will be released as needed outside of the major/minor release schedule.
 
 # Timetable
-Release date|Proposed msmquote version|JDK version
+Release date|Proposed msmquote version
+-|-
+Jul 2023|4.2.0
+Oct 2023|4.3.0
+Jan 2024|4.4.0
+Apr 2024|4.5.0
+
+# Proposed Updates
+msmquote version|Category|Description
 -|-|-
-Jul 2023|4.2.0|17.0.8
-Oct 2023|4.3.0|17.0.9
-Jan 2024|4.4.0|17.0.10
-Apr 2024|4.5.0|17.0.11
+4.3.0|Change/Enhancement|Handle stale quote data: set the Portfolio *Change* column to 0 when the received quote data is more than 5 days old.
+4.3.0|Maintenance|Update Java to 17.0.9.
+4.4.0|Maintenance|Update Java to 17.0.10.
+4.5.0|Maintenance|Update Java to 17.0.11.
