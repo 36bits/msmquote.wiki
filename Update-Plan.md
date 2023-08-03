@@ -13,7 +13,7 @@ Proposed msmquote version|Release date
 # Proposed Updates
 msmquote version|Category|Description
 -|-|-
-4.3.0|Change/Enhancement|Handle stale quote data: set the Portfolio *Change* column to 0 when the received quote data is more than 5 days old.
+4.3.0|Change/Enhancement|Handle stale quote data: sets the Portfolio *Change* column to 0 when the received quote data is more than 5 days old.
 4.3.0|Change/Enhancement|Add capability to override automatic quote adjustment for either a currency or a combination of a currency and quote type.
 4.3.0|Maintenance|Update Java to 17.0.9.
 4.4.0|Maintenance|Update Java to 17.0.10.
