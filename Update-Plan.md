@@ -12,7 +12,7 @@ Proposed msmquote version|Release date
 
 # Proposed Updates
 msmquote version|Category|Component|Description
--|-|-
+-|-|-|-
 4.3.0|Change/Enhancement|msmcore|Handle stale quote data: sets the Portfolio *Change* column to 0 when the received quote data is more than 5 days old.
 4.3.0|Change/Enhancement|msmquote|Add capability to override automatic quote adjustment for either a currency or a combination of a currency and quote type.
 4.3.0|Bug Fix|msmcore|Fix incorrect symbol truncation.
