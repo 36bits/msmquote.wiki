@@ -11,10 +11,12 @@ Proposed msmquote version|Release date
 4.5.0|Apr 2024
 
 # Proposed Updates
-msmquote version|Category|Description
+msmquote version|Category|Component|Description
 -|-|-
-4.3.0|Change/Enhancement|Handle stale quote data: sets the Portfolio *Change* column to 0 when the received quote data is more than 5 days old.
-4.3.0|Change/Enhancement|Add capability to override automatic quote adjustment for either a currency or a combination of a currency and quote type.
-4.3.0|Maintenance|Update Java to 17.0.9.
-4.4.0|Maintenance|Update Java to 17.0.10.
-4.5.0|Maintenance|Update Java to 17.0.11.
+4.3.0|Change/Enhancement|msmcore|Handle stale quote data: sets the Portfolio *Change* column to 0 when the received quote data is more than 5 days old.
+4.3.0|Change/Enhancement|msmquote|Add capability to override automatic quote adjustment for either a currency or a combination of a currency and quote type.
+4.3.0|Bug Fix|msmcore|Fix incorrect symbol truncation.
+4.3.0|Maintenance|msmquote|Update google-api-services-sheets to v4-rev20230808-2.0.0.
+4.3.0|Maintenance|Java|Update to 17.0.9.
+4.4.0|Maintenance|Java|Update to 17.0.10.
+4.5.0|Maintenance|Java|Update to 17.0.11.
