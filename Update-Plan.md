@@ -1,5 +1,5 @@
 # Plan
-* The intention is to release a major or minor update to **msmquote** every quarter, shortly after the release of the quarterly [OpenJDK 17 update](https://wiki.openjdk.org/display/JDKUpdates/JDK+17u).
+* The intention is to release a major or minor update to **msmquote** every quarter, shortly after the release of the quarterly [OpenJDK 21 update](https://wiki.openjdk.org/display/JDKUpdates/JDK+21u).
 * Patch updates will be released as needed outside of the major/minor release schedule.
 
 # Timetable
@@ -18,6 +18,6 @@ msmquote version|Category|Description
 4.3.0|Bug fix|Fix incorrect symbol truncation.
 4.3.0|Bug fix|Fix issue preventing manual price updates and QIF import or manual entry of buy/sell transactions.
 4.3.0|Maintenance|Update google-api-services-sheets to v4-rev20230815.
-4.3.0|Maintenance|Update Java to 17.0.9.
-4.4.0|Maintenance|Update Java to 17.0.10.
-4.5.0|Maintenance|Update Java to 17.0.11.
+4.3.0|Maintenance|Update to Java 21.0.1
+4.4.0|Maintenance|Update to Java 21.0.2
+4.5.0|Maintenance|Update to Java 21.0.3
