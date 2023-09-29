@@ -12,16 +12,20 @@
 * `3` Execution terminated with fatal errors.
 
 # Supported Quote Types and Data
-The following quote types and data - where they are provided by the quote source - are currently supported:
+The following quote types and data are supported and updated for the indicated quote sources:
 
 ||Price|Open|High|Low|Volume|Day change|52 week high|52 week low|Bid|Ask|Capitalisation|Shares outstanding|PE|Dividend yield|Exchange rate
 -|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
-**Equities**|x|x|x|x|x|x|x|x|x|x|x|x|x|x
-**ETFs**|x|x|x|x|x|x|x|x|x|x|x|x|x|x
-**Bonds**|x|x|x|x|x|x|x|x|x|x
-**Indices**|x|x|x|x|x|x|x|x|x|x
-**Mutual funds**|x|||||x|x|x
-**Currency pairs**|||||||||||||||x
+**Equities**|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|●|●|● ♦|● ♦|● ♦|●
+**ETFs**|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|●|●|● ♦|● ♦|●|●
+**Bonds**|●|●|●|●|●|●|●|●|●|●
+**Indices**|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|●|●|●|●
+**Mutual funds**|● ♦|||||● ♦|●|●
+**Currency pairs**|||||||||||||||● ♦
+
+**Key:**  
+● Yahoo Finance  
+♦ Google Finance
 
 # Portfolio Status Bar Index Values
 The Money portfolio status bar index values will be shown as *N/A* unless the correct symbols are defined in your Money file. Use the following symbols within your Money file to enable the portfolio status bar index values to be displayed correctly:
@@ -94,6 +98,3 @@ If the automatic addition of the Yahoo Finance exchange suffix is not supported 
 
 # Java Runtime Environment
 The **msmquote** ZIP archive includes the Java Runtime Environment (JRE) needed to run **msmquote**.  There is no requirement to install an additional JRE.
-
-# Known Issues
-* Portfolio update timestamp and status line index values are displayed correctly in Money 2004 but not in Money 2005 and later versions.
