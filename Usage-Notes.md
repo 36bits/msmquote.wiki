@@ -16,16 +16,16 @@ The following quote types and data are supported and updated for the indicated q
 
 ||Price|Open|High|Low|Volume|Day change|52 week high|52 week low|Bid|Ask|Capitalisation|Shares outstanding|PE|Dividend yield|Exchange rate
 -|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
-**Equities**|YF GF|YF GF|YF GF|YF GF|YF GF|YF GF|YF GF|YF GF|YF|YF|YF GF|YF GF|YF GF|YF
-**ETFs**|YF GF|YF GF|YF GF|YF GF|YF GF|YF GF|YF GF|YF GF|YF|YF|YF GF|YF GF|YF|YF
-**Bonds**|YF|YF|YF|YF|YF|YF|YF|YF|YF|YF
-**Indices**|YF GF|YF GF|YF GF|YF GF|YF GF|YF GF|YF|YF|YF|YF
-**Mutual funds**|YF GF|||||YF GF|YF|YF
-**Currency pairs**|||||||||||||||YF GF
+**Equities**|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|●|●|● ♦|● ♦|● ♦|●
+**ETFs**|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|●|●|● ♦|● ♦|●|●
+**Bonds**|●|●|●|●|●|●|●|●|●|●
+**Indices**|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|●|●|●|●
+**Mutual funds**|● ♦|||||● ♦|●|●
+**Currency pairs**|||||||||||||||● ♦
 
 **Key:**  
-YF = Yahoo Finance  
-GF = Google Finance
+● Yahoo Finance  
+♦ Google Finance
 
 # Portfolio Status Bar Index Values
 The Money portfolio status bar index values will be shown as *N/A* unless the correct symbols are defined in your Money file. Use the following symbols within your Money file to enable the portfolio status bar index values to be displayed correctly:
