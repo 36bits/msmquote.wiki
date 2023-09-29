@@ -1,4 +1,4 @@
-# Plan
+# Overview
 * The intention is to release a major or minor update to **msmquote** every quarter, shortly after the release of the quarterly [OpenJDK 21 update](https://wiki.openjdk.org/display/JDKUpdates/JDK+21u).
 * Patch updates will be released as needed outside of the major/minor release schedule.
 

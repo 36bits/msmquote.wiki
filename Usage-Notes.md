@@ -12,16 +12,20 @@
 * `3` Execution terminated with fatal errors.
 
 # Supported Quote Types and Data
-The following quote types and data - where they are provided by the quote source - are currently supported:
+The following quote types and data are supported and updated for the indicated quote sources:
 
 ||Price|Open|High|Low|Volume|Day change|52 week high|52 week low|Bid|Ask|Capitalisation|Shares outstanding|PE|Dividend yield|Exchange rate
 -|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
-**Equities**|x|x|x|x|x|x|x|x|x|x|x|x|x|x
-**ETFs**|x|x|x|x|x|x|x|x|x|x|x|x|x|x
-**Bonds**|x|x|x|x|x|x|x|x|x|x
-**Indices**|x|x|x|x|x|x|x|x|x|x
-**Mutual funds**|x|||||x|x|x
-**Currency pairs**|||||||||||||||x
+**Equities**|YF GF|YF GF|YF GF|YF GF|YF GF|YF GF|YF GF|YF GF|YF|YF|YF GF|YF GF|YF GF|YF
+**ETFs**|YF GF|YF GF|YF GF|YF GF|YF GF|YF GF|YF GF|YF GF|YF|YF|YF GF|YF GF|YF|YF
+**Bonds**|YF|YF|YF|YF|YF|YF|YF|YF|YF|YF
+**Indices**|YF GF|YF GF|YF GF|YF GF|YF GF|YF GF|YF|YF|YF|YF
+**Mutual funds**|YF GF|||||YF GF|YF|YF
+**Currency pairs**|||||||||||||||YF GF
+
+**Key:**  
+YF = Yahoo Finance  
+GF = Google Finance
 
 # Portfolio Status Bar Index Values
 The Money portfolio status bar index values will be shown as *N/A* unless the correct symbols are defined in your Money file. Use the following symbols within your Money file to enable the portfolio status bar index values to be displayed correctly:
