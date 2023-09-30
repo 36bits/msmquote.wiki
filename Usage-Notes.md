@@ -30,12 +30,12 @@ The following quote types and data are supported and updated for the indicated q
 # Portfolio Status Bar Index Values
 The Money portfolio status bar index values will be shown as *N/A* unless the correct symbols are defined in your Money file. Use the following symbols within your Money file to enable the portfolio status bar index values to be displayed correctly:
 
-Index|Money symbol
-:-|:-
-DJIA|$US:INDU
-S&P 500|$US:INX
-FTSE 100|$US:FTSE
-NASDAQ Composite|$US:COMPX
+Index|Money symbol (base currency is not USD)|Money symbol (base currency is USD)
+:-|:-|:-
+DJIA|$US:INDU|$INDU
+S&P 500|$US:INX|$INX
+FTSE 100|$US:FTSE|$FTSE
+NASDAQ Composite|$US:COMPX|$COMPX
 
 # Automatic Yahoo Finance Exchange Suffix Addition
 The Yahoo Finance auto-generated quote source currently supports the automatic addition of Yahoo Finance exchange suffixes for these Money country/regions:
