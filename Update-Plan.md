@@ -20,6 +20,6 @@ msmquote version|Category|Description
 4.3.0|Maintenance|Update to Java 21.0.1.
 4.3.0|Maintenance|Update google-api-services-sheets to v4-rev20230815.
 4.3.0|Maintenance|Update jackson-databind to 2.15.3.
-4.3.0|Maintenance|Update log4j-core to 2.21.0.
+4.3.0|Maintenance|Update log4j-core to 2.21.1.
 4.4.0|Maintenance|Update to Java 21.0.2.
 4.5.0|Maintenance|Update to Java 21.0.3.
