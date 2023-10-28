@@ -17,7 +17,7 @@ msmquote version|Category|Description
 4.3.0|Change/enhancement|Add capability to override automatic quote adjustment for either a currency or a combination of a currency and quote type.
 4.3.0|Bug fix|Fix incorrect symbol truncation.
 4.3.0|Bug fix|Fix issue preventing manual price updates and QIF import or manual entry of buy/sell transactions.
-4.3.0|Maintenance|Update to Java 21.0.1.
+4.3.0|Maintenance|Update to Java 21.0.1.12.
 4.3.0|Maintenance|Update google-api-services-sheets to v4-rev20230815.
 4.3.0|Maintenance|Update jackson-databind to 2.15.3.
 4.3.0|Maintenance|Update log4j-core to 2.21.1.
