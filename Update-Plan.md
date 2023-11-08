@@ -3,7 +3,7 @@
 * Patch updates will be released as needed outside of the major/minor release schedule.
 
 # Timetable
-msmquote version|Release date
+msmquote version|Release month
 -|-
 4.4.0|Feb 2024
 4.5.0|May 2024
