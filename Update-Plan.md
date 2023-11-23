@@ -13,4 +13,5 @@ msmquote version|Category|Description
 -|-|-
 4.4.0|Maintenance|Update to Java 21.0.2.
 4.4.0|Maintenance|Update jackson-databind to 2.16.0.
+4.4.0|Maintenance|Update log4j-core to 2.22.0.
 4.5.0|Maintenance|Update to Java 21.0.3.
