@@ -29,7 +29,7 @@
 2. In the *Symbol* field, overtype the exchange prefix with the two-character [country ISO code](https://www.iso.org/obp/ui/#search/code/) corresponding to the regional format setting of your Windows environment. If required, you can also make a change to the symbol part of the field at the same time, for example by adding the appropriate Yahoo Finance exchange suffix.
 3. Click on the *Comment* field.
 4. You will then be prompted as to whether you want to change the country/region for the investment: select *No*.
-5. The exchange prefix will revert to the original value but it will have been removed from in the underlying record for that investment. The investment symbol itself will now reflect any other change made in step 2.
+5. The exchange prefix will revert to the original value but it will have been removed from the underlying record for that investment. The investment symbol itself will now reflect any other change made in step 2.
 6. Click *Done*.
 
 ## Money 2004
