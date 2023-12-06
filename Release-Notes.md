@@ -1,3 +1,29 @@
+# msmquote 4.3.0
+
+## Important Note
+**A _Quick File Repair_ must be run on your Money file before msmquote 4.3.0 is run for the first time.**
+
+## New Features
+* None.
+
+## Other Changes and Enhancements
+* Handle stale quote data: set the Portfolio *Change* column to 0 when the received quote data is more than 5 days old.
+* Add capability to override automatic quote adjustment for either a currency or a combination of a currency and quote type.
+
+## Bug Fixes
+* Fix incorrect symbol truncation.
+* Fix issue preventing manual price updates and QIF import or manual entry of buy/sell transactions.
+
+## Maintenance
+* Update to Java 21.0.1.12.
+* Update google-api-services-sheets to v4-rev20230815.
+* Update jackson-databind to 2.15.3.
+* Update log4j-core to 2.21.1.
+* Update msmcore to 2.1.0.
+
+## SHA512 Hash
+`ed5a8ccc9d212f55a5f3ccd7e710cd90eb2720228d0d91d1ea5b4a853dc1bc22cb1555e5a4c1742070281ae270da51d5de2f967f1bb85f486a29b2d1d3cb4310  msmquote-4.3.0.zip`
+
 # msmquote 4.2.0
 
 ## New Features
