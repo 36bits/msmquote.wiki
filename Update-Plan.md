@@ -11,6 +11,7 @@ msmquote version|Release month
 # Proposed Updates
 msmquote version|Category|Description
 -|-|-
+4.4.0|Bug fix|Symbol sizes greater than the Money maximum will now be truncated instead of rejected when using the Yahoo Finance user-generated quote source.
 4.4.0|Maintenance|Update to Java 21.0.2.
 4.4.0|Maintenance|Update jackson-databind to 2.16.0.
 4.4.0|Maintenance|Update log4j-core to 2.22.0.
