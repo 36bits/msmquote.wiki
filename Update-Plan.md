@@ -15,4 +15,5 @@ msmquote version|Category|Description
 4.4.0|Maintenance|Update to Java 21.0.2.
 4.4.0|Maintenance|Update jackson-databind to 2.16.1.
 4.4.0|Maintenance|Update log4j-core to 2.22.1.
+4.4.0|Maintenance|Update google-oauth-client-jetty to 1.35.0.
 4.5.0|Maintenance|Update to Java 21.0.3.
