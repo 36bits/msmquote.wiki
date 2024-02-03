@@ -12,3 +12,4 @@ msmquote version|Release month
 msmquote version|Category|Description
 -|-|-
 4.5.0|Maintenance|Update to Java 21.0.3.
+4.6.0|Maintenance|Update to Java 21.0.4.
