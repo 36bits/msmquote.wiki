@@ -1,7 +1,31 @@
+# msmquote 4.4.0
+
+## Important Notice
+When upgrading msmquote from a version prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running msmquote for the first time.
+
+## New Features
+* None.
+
+## Other Changes and Enhancements
+* None.
+
+## Bug Fixes
+* Symbol sizes greater than the Money maximum will now be truncated instead of rejected when using the Yahoo Finance user-generated quote source.
+
+## Maintenance
+* Update to Java 21.0.2.
+* Update jackson-databind to 2.16.1.
+* Update log4j-core to 2.22.1.
+* Update google-oauth-client-jetty to 1.35.0.
+* Update msmcore to 2.1.1.
+
+## SHA512 Hash
+`03ed07ef8cb639733de32d8a249dac98ec46f88e9d961248103e3cbd15f6a461538eadba5ad70dd72dae0e8e363cf23c307cf459db534d06c01e063422beb892  msmquote-4.4.0.zip`
+
 # msmquote 4.3.0
 
-## Important Note
-**A _Quick File Repair_ must be run on your Money file before msmquote 4.3.0 is run for the first time.**
+## Important Notice
+When upgrading msmquote from a version prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running msmquote for the first time.
 
 ## New Features
 * None.
