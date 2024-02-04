@@ -14,7 +14,7 @@ Historical data for a single security can be updated where a quote is available 
 # Getting Started
 Download the latest **msmquote** [ZIP archive](https://github.com/36bits/msmquote/releases) and extract it to a suitable folder on your machine. Then run **msmquote** from the root of the extracted folder using the following command line:
 
-`bin\java -jar msmquote-4.3.0.jar moneyfile.mny password`
+`bin\java -jar msmquote-4.4.0.jar moneyfile.mny password`
 
 Where:
 * `moneyfile.mny` is the Microsoft Money file that you wish to update (the file must not be open in Microsoft Money when **msmquote** is run);
@@ -22,7 +22,7 @@ Where:
 
 **msmquote** defaults to using the Yahoo Finance auto-generated quote source. To use other quote sources, add a source parameter to the command line as follows:
 
-`bin\java -jar msmquote-4.3.0.jar moneyfile.mny password source`
+`bin\java -jar msmquote-4.4.0.jar moneyfile.mny password source`
 
 Where:
 * `source` overrides the default quote source. For full details see the [Yahoo Finance Quote Sources](https://github.com/36bits/msmquote/wiki/Yahoo-Finance-Quote-Sources) and [Google Sheets Quote Sources](https://github.com/36bits/msmquote/wiki/Google-Sheets-Quote-Sources) pages.
