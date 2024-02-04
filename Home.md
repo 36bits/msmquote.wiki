@@ -31,6 +31,7 @@ Where:
 * `source` overrides the default quote source. For full details see the [Yahoo Finance Quote Sources](https://github.com/36bits/msmquote/wiki/Yahoo-Finance-Quote-Sources) and [Google Sheets Quote Sources](https://github.com/36bits/msmquote/wiki/Google-Sheets-Quote-Sources) pages.
 
 # News
+- 3 Feb 2024: [msmquote 4.4.0](https://github.com/36bits/msmquote/releases/tag/v4.4.0) released.
 - 7 Nov 2023: [msmquote 4.3.0](https://github.com/36bits/msmquote/releases/tag/v4.3.0) released.
 - 20 Jul 2023: [msmquote 4.2.0](https://github.com/36bits/msmquote/releases/tag/v4.2.0) released.
 - 26 Jun 2023: [msmquote 4.1.8](https://github.com/36bits/msmquote/releases/tag/v4.1.8) released.
