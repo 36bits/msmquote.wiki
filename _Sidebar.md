@@ -5,4 +5,4 @@
 [Usage Notes](https://github.com/36bits/msmquote/wiki/Usage-Notes)  
 [How To](https://github.com/36bits/msmquote/wiki/How-To)  
 [Release Notes](https://github.com/36bits/msmquote/wiki/Release-Notes)  
-[Update Plan](https://github.com/36bits/msmquote/wiki/Update-Plan)
+[Release Schedule](https://github.com/36bits/msmquote/wiki/Release-Schedule)
