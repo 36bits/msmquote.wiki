@@ -11,7 +11,9 @@ msmquote version|Release month
 # Proposed Updates
 msmquote version|Category|Description
 -|-|-
+4.5.0|Change/enhancement|Improve Yahoo cookie check and overall use of exceptions.
 4.5.0|Maintenance|Update to Java 21.0.3.
 4.5.0|Maintenance|Update log4j-core to 2.23.1.
 4.5.0|Maintenance|Update jackson-databind to 2.17.0.
+4.5.0|Maintenance|Update google-api-services-sheets to v4-rev20240319-2.0.0.
 4.6.0|Maintenance|Update to Java 21.0.4.
