@@ -5,7 +5,6 @@
 # Timetable
 msmquote version|Release month
 -|-
-4.5.0|May 2024
 4.6.0|August 2024
 
 # Proposed Updates
