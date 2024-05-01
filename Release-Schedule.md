@@ -11,3 +11,4 @@ msmquote version|Release month
 msmquote version|Category|Description
 -|-|-
 4.6.0|Maintenance|Update to Java 21.0.4.
+4.6.0|Maintenance|Update google-api-services-sheets to v4-rev20240423-2.0.0
