@@ -6,6 +6,7 @@
 msmquote version|Release month
 -|-
 4.6.0|August 2024
+4.7.0|November 2024
 
 # Proposed Updates
 msmquote version|Category|Description
@@ -13,3 +14,4 @@ msmquote version|Category|Description
 4.6.0|Maintenance|Update to Java 21.0.4.
 4.6.0|Maintenance|Update google-api-services-sheets to v4-rev20240423-2.0.0.
 4.6.0|Maintenance|Update jackson-databind to 2.17.1.
+4.7.0|Maintenance|Update to Java 21.0.5.
