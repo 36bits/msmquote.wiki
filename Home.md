@@ -63,4 +63,5 @@ Where:
 - 12 Oct 2018: [msmquote 1.0.1 beta](https://github.com/36bits/msmquote/releases/tag/1.0.1-beta) released.
 - 8 Oct 2018: [msmquote 1.0.0 beta](https://github.com/36bits/msmquote/releases/tag/1.0.0-beta) released.
 
+# Build Success!
 [[images/msmquote-mvn-tvi920c.jpg]]
