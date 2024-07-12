@@ -94,7 +94,7 @@ United States|No suffix is added
 UAE|.AE
 Venezuela|.CR
 
-If the automatic addition of the Yahoo Finance exchange suffix is not supported by **msmquote** then you will need to enter the Yahoo Finance symbol yourself into the Money investment symbol field. If the symbol field begins with a Money exchange prefix in the format `XX:` then you will also need to carry out the steps needed to remove the prefix (instructions provided [here](https://github.com/36bits/msmquote/wiki/Frequently-Asked-Questions#how-do-i-remove-the-money-exchange-prefix-from-an-investment-symbol?)) in order to enter the Yahoo Finance symbol.
+If the automatic addition of the Yahoo Finance exchange suffix is not supported by **msmquote** then you will need to enter the Yahoo Finance symbol yourself into the Money investment symbol field. If the symbol field begins with a Money exchange prefix in the format `XX:` then you will also need to carry out the steps needed to remove the prefix (instructions provided [here](https://github.com/36bits/msmquote/wiki/Frequently-Asked-Questions#how-do-i-remove-the-money-exchange-prefix-from-an-investment-symbol)) in order to enter the Yahoo Finance symbol.
 
 # Java Runtime Environment
 The **msmquote** ZIP archive includes the Java Runtime Environment (JRE) needed to run **msmquote**.  There is no requirement to install an additional JRE.
