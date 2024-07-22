@@ -25,7 +25,7 @@ WMT|United States|WMT
 The symbol itself in your Money file will remain unchanged.
 
 ### Selecting which Securities and Exchange Rates to Update
-When using an auto-generated URL you may wish to limit which securities and exchange rates are updated; details of how to achieve this are provided on the How To page [here](https://github.com/36bits/msmquote/wiki/How-To#select-which-securities-to-update).
+When using an auto-generated URL you may wish to limit which securities and exchange rates are updated; details of how to achieve this are provided [here](https://github.com/36bits/msmquote/wiki/Frequently-Asked-Questions#how-can-i-select-which-securities-to-update).
 
 # Yahoo Finance API with User-Generated URL
 You can define your own list of security and currency exchange rate symbols to update after the `symbols=` statement in the source parameter.
