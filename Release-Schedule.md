@@ -13,4 +13,5 @@ msmquote version|Category|Description
 -|-|-
 4.7.0|Maintenance|Update to Java 21.0.5.
 4.7.0|Maintenance|Update google-api-services-sheets to v4-rev20240826-2.0.0.
+4.7.0|Maintenance|Update log4j-core to 2.24.0.
 4.8.0|Maintenance|Update to Java 21.0.6.
