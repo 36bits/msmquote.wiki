@@ -1,3 +1,27 @@
+# msmquote 4.7.0
+
+## Important Notice
+When upgrading msmquote from a version prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running msmquote for the first time.
+
+## New Features
+* None.
+
+## Other Changes and Enhancements
+* None.
+
+## Bug Fixes
+* None.
+
+## Maintenance
+* Update to Java 21.0.5.
+* Update google-api-services-sheets to v4-rev20241008-2.0.0.
+* Update log4j-core to 2.24.1.
+* Update jackson-databind to 2.18.1.
+* Update msmcore to 2.1.4.
+
+## SHA512 Hash
+`87312674ea9ff6692ca5476cb105dc29dd8ae9ab7f839012f0eb066c231e0c59e6136bdc6712843535fab09445dcfbeb938e8333e97a4d0062937b5c153f0925  msmquote-4.7.0.zip`
+
 # msmquote 4.6.0
 
 ## Important Notice
