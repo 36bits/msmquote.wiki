@@ -16,6 +16,7 @@ msmquote version|Category|Description
 4.8.0|Maintenance|Update jackson-databind to 2.18.2.
 4.8.0|Maintenance|Update google-api-services-sheets to v4-rev20241203-2.0.0.
 4.8.0|Maintenance|Update google-oauth-client-jetty to 1.37.0.
+4.8.0|Maintenance|Update msmcore to 2.1.5.
 4.8.0|Maintenance|Update log4j-core to 2.24.3 (msmcore).
 4.8.0|Maintenance|Update jackcess to 4.0.8 (msmcore).
 4.9.0|Maintenance|Update to Java 21.0.7.
