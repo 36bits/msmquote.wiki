@@ -8,6 +8,7 @@ msmquote version|Release month
 4.8.0|February 2025
 4.9.0|May 2025
 4.10.0|August 2025
+4.11.0|November 2025
 
 # Proposed Updates
 msmquote version|Category|Description
@@ -22,3 +23,4 @@ msmquote version|Category|Description
 4.8.0|Maintenance|Update msmcore jackcess to 4.0.8.
 4.9.0|Maintenance|Update to Java 21.0.7.
 4.10.0|Maintenance|Update to Java 21.0.8.
+4.11.0|Maintenance|Update to Java 21.0.9.
