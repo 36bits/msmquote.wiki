@@ -1,7 +1,7 @@
 # msmquote 4.8.0
 
 ## Important Notice
-A *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time if upgrading from a version prior to 4.3.0, 
+A *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time if upgrading from a version prior to 4.3.0.
 
 ## New Features
 * None.
