@@ -1,3 +1,29 @@
+# msmquote 4.8.0
+
+## Important Notice
+A *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time if upgrading from a version prior to 4.3.0, 
+
+## New Features
+* None.
+
+## Other Changes and Enhancements
+* Add support for cryptocurrency quote type in the Yahoo Finance API quote source.
+
+## Bug Fixes
+* None.
+
+## Maintenance
+* Update to Java 21.0.6.
+* Update jackson-databind to 2.18.2.
+* Update google-api-services-sheets to v4-rev20250106-2.0.0.
+* Update google-oauth-client-jetty to 1.37.0.
+* Update msmcore to 2.1.5.
+* Update msmcore log4j-core to 2.24.3.
+* Update msmcore jackcess to 4.0.8.
+
+## SHA512 Hash
+`411c0edd18d69a030a8c2ab7a42e68195a84d10d97a001fc4dda4de3d8de72d4564340d47b848525269cf6c03e7da4e82919ca94f123d71cb70e639450991f53  msmquote-4.8.0.zip`
+
 # msmquote 4.7.0
 
 ## Important Notice

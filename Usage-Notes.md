@@ -21,6 +21,7 @@ The following quote types and data are supported and updated for the indicated q
 **Bonds**|●|●|●|●|●|●|●|●|●|●
 **Indices**|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|●|●|●|●
 **Mutual funds**|● ♦|||||● ♦|●|●
+**Cryptocurrencies**|●|●|●|●|●|●|●|●|||●|●
 **Currency pairs**|||||||||||||||● ♦
 
 **Key:**  
