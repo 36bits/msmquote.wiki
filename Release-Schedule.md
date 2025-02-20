@@ -13,5 +13,7 @@ msmquote version|Release month
 msmquote version|Category|Description
 -|-|-
 4.9.0|Maintenance|Update to Java 21.0.7.
+4.9.0|Maintenance|Update google-api-services-sheets to v4-rev20250211-2.0.0.
+4.9.0|Maintenance|Update google-oauth-client-jetty to 1.37.0.
 4.10.0|Maintenance|Update to Java 21.0.8.
 4.11.0|Maintenance|Update to Java 21.0.9.
