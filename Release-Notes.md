@@ -1,7 +1,27 @@
+# msmquote 4.8.1
+
+## Important Notice
+If upgrading from a release of msmquote prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time.
+
+## New Features
+* None.
+
+## Other Changes and Enhancements
+* None.
+
+## Bug Fixes
+* Fix "Too Many Requests" response from Yahoo Finance API (issue [#20](../../issues/20)).
+
+## Maintenance
+* None.
+
+## SHA512 Hash
+`d656dfc91a201eeeeba8167a22b5adebed51240c6c94385655c66da6f8077de5f3e6056fb638696c4c736dcd39c7c0efafebc3f506eb87fad8c4fd2251052e9b  msmquote-4.8.1.zip`
+
 # msmquote 4.8.0
 
 ## Important Notice
-A *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time, if upgrading from a version prior to 4.3.0.
+If upgrading from a release of msmquote prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time.
 
 ## New Features
 * None.
