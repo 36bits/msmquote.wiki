@@ -10,7 +10,7 @@ If upgrading from a release of msmquote prior to 4.3.0, a *Quick File Repair* mu
 * None.
 
 ## Bug Fixes
-* Fix "Too Many Requests" response from Yahoo Finance API (issue [#20](../../issues/20)).
+* Fix "Too Many Requests" response from Yahoo Finance API (issue [#20](/36bits/msmquote/issues/20)).
 
 ## Maintenance
 * None.

@@ -12,7 +12,7 @@ Historical data for a single security can be updated where a quote is available 
 * A Google Sheets spreadsheet with quote data provided by the [GOOGLEFINANCE](https://support.google.com/docs/answer/3093281) security information function.
 
 # Getting Started
-Download the latest **msmquote** [ZIP archive](../../releases) and extract it to a suitable folder on your machine. Then run **msmquote** from the root of the extracted folder using the following command line:
+Download the latest **msmquote** [ZIP archive](/36bits/msmquote/releases) and extract it to a suitable folder on your machine. Then run **msmquote** from the root of the extracted folder using the following command line:
 
 `bin\java -jar msmquote-4.8.1.jar moneyfile.mny password`
 
@@ -28,47 +28,47 @@ Usage notes:
 `bin\java -jar msmquote-4.8.0.jar moneyfile.mny password source`
 
 Where:
-* `source` overrides the default quote source. For full details see the [Yahoo Finance Quote Sources](../../wiki/Yahoo-Finance-Quote-Sources) and [Google Sheets Quote Sources](../../wiki/Google-Sheets-Quote-Sources) pages.
+* `source` overrides the default quote source. For full details see the [Yahoo Finance Quote Sources](/36bits/msmquote/wiki/Yahoo-Finance-Quote-Sources) and [Google Sheets Quote Sources](/36bits/msmquote/wiki/Google-Sheets-Quote-Sources) pages.
 
 # News
-- 21 Feb 2025: [msmquote 4.8.1](../../releases/tag/v4.8.1) released.
-- 3 Feb 2025: [msmquote 4.8.0](../../releases/tag/v4.8.0) released.
-- 8 Nov 2024: [msmquote 4.7.0](../../releases/tag/v4.7.0) released.
-- 12 Aug 2024: [msmquote 4.6.0](../../releases/tag/v4.6.0) released.
-- 1 May 2024: [msmquote 4.5.0](../../releases/tag/v4.5.0) released.
-- 3 Feb 2024: [msmquote 4.4.0](../../releases/tag/v4.4.0) released.
-- 7 Nov 2023: [msmquote 4.3.0](../../releases/tag/v4.3.0) released.
-- 20 Jul 2023: [msmquote 4.2.0](../../releases/tag/v4.2.0) released.
-- 26 Jun 2023: [msmquote 4.1.8](../../releases/tag/v4.1.8) released.
-- 7 Jun 2023: [msmquote 4.1.7](../../releases/tag/v4.1.7) released.
-- 30 May 2023: [msmquote 4.1.6](../../releases/tag/v4.1.6) released.
-- 9 May 2023: [msmquote 4.1.5](../../releases/tag/v4.1.5) released.
-- 30 Jan 2023: [msmquote 4.1.4](../../releases/tag/v4.1.4) released.
-- 23 Oct 2022: [msmquote 4.1.3](../../releases/tag/v4.1.3) released.
-- 22 Jun 2022: [msmquote 4.1.2](../../releases/tag/v4.1.2) released.
-- 8 Apr 2022: [msmquote 4.1.1](../../releases/tag/v4.1.1) released.
-- 13 Jan 2022: [msmquote 4.1.0](../../releases/tag/v4.1.0) released.
-- 18 Dec 2021: [msmquote 4.0.2](../../releases/tag/v4.0.2) released.
-- 16 Dec 2021: [msmquote 4.0.1](../../releases/tag/v4.0.1) released.
-- 10 Dec 2021: [msmquote 4.0.0](../../releases/tag/v4.0.0) released.
-- 10 Mar 2021: [msmquote 3.1.6](../../releases/tag/v3.1.6) released.
-- 21 Dec 2020: [msmquote 3.1.5](../../releases/tag/v3.1.5) released.
-- 16 Dec 2020: [msmquote 3.1.5 beta 1](../../releases/tag/v3.1.5-beta-1) released.
-- 19 Oct 2020: [msmquote 3.1.4](../../releases/tag/v3.1.4) released.
-- 17 Jun 2020: [msmquote 3.1.3](../../releases/tag/v3.1.3) released.
-- 4 Jun 2020: [msmquote 3.1.2](../../releases/tag/v3.1.2) released.
-- 28 May 2020: [msmquote 3.1.1](../../releases/tag/v3.1.1) released.
-- 27 May 2020: [msmquote 3.1.0](../../releases/tag/v3.1.0) released.
-- 15 May 2020: [msmquote 3.0.0](../../releases/tag/v3.0.0) released.
-- 14 Nov 2019: [msmquote 2.0.5](../../releases/tag/v2.0.5) released.
-- 13 Nov 2019: [msmquote 2.0.4](../../releases/tag/v2.0.4) released.
-- 14 Jun 2019: [msmquote 2.0.3 beta](../../releases/tag/2.0.3-beta) released.
-- 22 Jan 2019: [msmquote 2.0.2 beta](../../releases/tag/2.0.2-beta) released.
-- 7 Jan 2019: [msmquote 2.0.1 beta](../../releases/tag/2.0.1-beta) released.
-- 8 Nov 2018: [msmquote 2.0.0 beta](../../releases/tag/2.0.0-beta) released.
-- 18 Oct 2018: [msmquote 1.0.2 beta](../../releases/tag/1.0.2-beta) released.
-- 12 Oct 2018: [msmquote 1.0.1 beta](../../releases/tag/1.0.1-beta) released.
-- 8 Oct 2018: [msmquote 1.0.0 beta](../../releases/tag/1.0.0-beta) released.
+- 21 Feb 2025: [msmquote 4.8.1](/36bits/msmquote/releases/tag/v4.8.1) released.
+- 3 Feb 2025: [msmquote 4.8.0](/36bits/msmquote/releases/tag/v4.8.0) released.
+- 8 Nov 2024: [msmquote 4.7.0](/36bits/msmquote/releases/tag/v4.7.0) released.
+- 12 Aug 2024: [msmquote 4.6.0](/36bits/msmquote/releases/tag/v4.6.0) released.
+- 1 May 2024: [msmquote 4.5.0](/36bits/msmquote/releases/tag/v4.5.0) released.
+- 3 Feb 2024: [msmquote 4.4.0](/36bits/msmquote/releases/tag/v4.4.0) released.
+- 7 Nov 2023: [msmquote 4.3.0](/36bits/msmquote/releases/tag/v4.3.0) released.
+- 20 Jul 2023: [msmquote 4.2.0](/36bits/msmquote/releases/tag/v4.2.0) released.
+- 26 Jun 2023: [msmquote 4.1.8](/36bits/msmquote/releases/tag/v4.1.8) released.
+- 7 Jun 2023: [msmquote 4.1.7](/36bits/msmquote/releases/tag/v4.1.7) released.
+- 30 May 2023: [msmquote 4.1.6](/36bits/msmquote/releases/tag/v4.1.6) released.
+- 9 May 2023: [msmquote 4.1.5](/36bits/msmquote/releases/tag/v4.1.5) released.
+- 30 Jan 2023: [msmquote 4.1.4](/36bits/msmquote/releases/tag/v4.1.4) released.
+- 23 Oct 2022: [msmquote 4.1.3](/36bits/msmquote/releases/tag/v4.1.3) released.
+- 22 Jun 2022: [msmquote 4.1.2](/36bits/msmquote/releases/tag/v4.1.2) released.
+- 8 Apr 2022: [msmquote 4.1.1](/36bits/msmquote/releases/tag/v4.1.1) released.
+- 13 Jan 2022: [msmquote 4.1.0](/36bits/msmquote/releases/tag/v4.1.0) released.
+- 18 Dec 2021: [msmquote 4.0.2](/36bits/msmquote/releases/tag/v4.0.2) released.
+- 16 Dec 2021: [msmquote 4.0.1](/36bits/msmquote/releases/tag/v4.0.1) released.
+- 10 Dec 2021: [msmquote 4.0.0](/36bits/msmquote/releases/tag/v4.0.0) released.
+- 10 Mar 2021: [msmquote 3.1.6](/36bits/msmquote/releases/tag/v3.1.6) released.
+- 21 Dec 2020: [msmquote 3.1.5](/36bits/msmquote/releases/tag/v3.1.5) released.
+- 16 Dec 2020: [msmquote 3.1.5 beta 1](/36bits/msmquote/releases/tag/v3.1.5-beta-1) released.
+- 19 Oct 2020: [msmquote 3.1.4](/36bits/msmquote/releases/tag/v3.1.4) released.
+- 17 Jun 2020: [msmquote 3.1.3](/36bits/msmquote/releases/tag/v3.1.3) released.
+- 4 Jun 2020: [msmquote 3.1.2](/36bits/msmquote/releases/tag/v3.1.2) released.
+- 28 May 2020: [msmquote 3.1.1](/36bits/msmquote/releases/tag/v3.1.1) released.
+- 27 May 2020: [msmquote 3.1.0](/36bits/msmquote/releases/tag/v3.1.0) released.
+- 15 May 2020: [msmquote 3.0.0](/36bits/msmquote/releases/tag/v3.0.0) released.
+- 14 Nov 2019: [msmquote 2.0.5](/36bits/msmquote/releases/tag/v2.0.5) released.
+- 13 Nov 2019: [msmquote 2.0.4](/36bits/msmquote/releases/tag/v2.0.4) released.
+- 14 Jun 2019: [msmquote 2.0.3 beta](/36bits/msmquote/releases/tag/2.0.3-beta) released.
+- 22 Jan 2019: [msmquote 2.0.2 beta](/36bits/msmquote/releases/tag/2.0.2-beta) released.
+- 7 Jan 2019: [msmquote 2.0.1 beta](/36bits/msmquote/releases/tag/2.0.1-beta) released.
+- 8 Nov 2018: [msmquote 2.0.0 beta](/36bits/msmquote/releases/tag/2.0.0-beta) released.
+- 18 Oct 2018: [msmquote 1.0.2 beta](/36bits/msmquote/releases/tag/1.0.2-beta) released.
+- 12 Oct 2018: [msmquote 1.0.1 beta](/36bits/msmquote/releases/tag/1.0.1-beta) released.
+- 8 Oct 2018: [msmquote 1.0.0 beta](/36bits/msmquote/releases/tag/1.0.0-beta) released.
 
 # Maven Build Success!
 [[images/msmquote-mvn-tvi920c.jpg|TeleVideo 920C terminal displaying Maven build]]
