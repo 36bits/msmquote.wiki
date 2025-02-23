@@ -31,6 +31,7 @@ Where:
 * `source` overrides the default quote source. For full details see the [Yahoo Finance Quote Sources](/36bits/msmquote/wiki/Yahoo-Finance-Quote-Sources) and [Google Sheets Quote Sources](/36bits/msmquote/wiki/Google-Sheets-Quote-Sources) pages.
 
 # News
+- 23 Feb 2025: Yahoo Finance quote data API [operational status page](https://status.pueblo.co.uk) added.
 - 21 Feb 2025: [msmquote 4.8.1](/36bits/msmquote/releases/tag/v4.8.1) released.
 - 3 Feb 2025: [msmquote 4.8.0](/36bits/msmquote/releases/tag/v4.8.0) released.
 - 8 Nov 2024: [msmquote 4.7.0](/36bits/msmquote/releases/tag/v4.7.0) released.
