@@ -41,7 +41,7 @@
 6. Click *Done*.
 
 # Is the Yahoo Finance quote data API currently operational?
-The operational status of the Yahoo Finance quote data API components can be found [here](https://status.pueblo.co.uk).
+The operational status of the Yahoo Finance quote data API can be found [here](https://status.pueblo.co.uk).
 
 # How can I get help with msmquote?
 * Open an [issue](https://github.com/36bits/msmquote/issues) or start a [discussion](https://github.com/36bits/msmquote/discussions) on GitHub.
