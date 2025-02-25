@@ -25,7 +25,7 @@ Usage notes:
 
 **msmquote** defaults to using the Yahoo Finance auto-generated quote source. To use other quote sources, add a source parameter to the command line as follows:
 
-`bin\java -jar msmquote-4.8.0.jar moneyfile.mny password source`
+`bin\java -jar msmquote-4.8.1.jar moneyfile.mny password source`
 
 Where:
 * `source` overrides the default quote source. For full details see the [Yahoo Finance Quote Sources](/36bits/msmquote/wiki/Yahoo-Finance-Quote-Sources) and [Google Sheets Quote Sources](/36bits/msmquote/wiki/Google-Sheets-Quote-Sources) pages.
