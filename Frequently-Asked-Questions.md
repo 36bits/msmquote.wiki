@@ -40,6 +40,13 @@
 5. The exchange prefix will now show as removed and the investment symbol will reflect any other change made in step 2.
 6. Click *Done*.
 
+# Can I update quote data for investment symbols that are longer than the Money maximum of 12 characters?
+Money supports a maximum investment symbol length of 12 characters (excluding the Money exchange prefix) and if you enter anything longer in the *Symbol* field of *Investment Details* it will be truncated. However it is possible to update quote data for truncated symbols as follows:
+1. If the symbol in the Money file includes a Money exchange prefix then remove the prefix by following the steps [here](#how-do-i-remove-the-money-exchange-prefix-from-an-investment-symbol).
+2. Run **msmquote** using a [[user-generated Yahoo Finance API URL|Yahoo-Finance-Quote-Sources#yahoo-finance-api-with-user-generated-url]] with the full un-truncated Yahoo Finance symbol.
+
+**msmquote** will retrieve the quote data from Yahoo Finance, look up the truncated symbol in your Money file and then update the corresponding quote data.
+
 # Is the Yahoo Finance quote data API currently operational?
 The operational status of the Yahoo Finance quote data API can be found [here](https://status.pueblo.co.uk).
 
