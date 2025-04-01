@@ -12,10 +12,11 @@ msmquote version|Release month
 # Proposed Updates
 msmquote version|Category|Description
 -|-|-
+4.9.0|Bug fix|Fix erroneous symbol truncation.
 4.9.0|Maintenance|Update to Java 21.0.7.
 4.9.0|Maintenance|Update google-api-services-sheets to v4-rev20250211-2.0.0.
 4.9.0|Maintenance|Update google-oauth-client-jetty to 1.39.0.
 4.9.0|Maintenance|Update jackson-databind to 2.18.3.
-4.9.0|Bug fix|Fix erroneous symbol truncation.
+4.9.0|Maintenance|Update bcprov-jdk18on to 1.80.
 4.10.0|Maintenance|Update to Java 21.0.8.
 4.11.0|Maintenance|Update to Java 25.
