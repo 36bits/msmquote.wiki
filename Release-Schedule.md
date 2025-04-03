@@ -2,10 +2,10 @@
 * The intention is to release a major or minor update to **msmquote** every quarter, on or shortly after the first day of the month following the release of the quarterly [OpenJDK 21 update](https://wiki.openjdk.org/display/JDKUpdates/JDK+21u).
 * Patch updates will be released as needed outside of the major/minor release schedule.
 
-# Proposed Releases
+# Future Releases
 ## msmquote 4.9.0
 Release month: May 2025
-### Change Log
+### Provisional Change Log
 Category|Description
 :-|:-
 Enhancement|Improve summary report.
@@ -19,14 +19,14 @@ Maintenance|Update msmcore to 3.0.0.
 
 ## msmquote 4.10.0
 Release month: August 2025
-### Change Log
+### Provisional Change Log
 Category|Description
 :-|:-
 Maintenance|Update to Java 21.0.8.
 
 ## msmquote 4.11.0
 Release month: November 2025
-### Change Log
+### Provisional Change Log
 Category|Description
 :-|:-
 Maintenance|Update to Java 25.
