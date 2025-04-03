@@ -12,6 +12,7 @@ msmquote version|Release month
 # Proposed Updates
 msmquote version|Category|Description
 -|-|-
+4.9.0|Enhancement|Improve summary report.
 4.9.0|Bug fix|Fix erroneous symbol truncation.
 4.9.0|Maintenance|Update to Java 21.0.7.
 4.9.0|Maintenance|Update google-api-services-sheets to v4-rev20250211-2.0.0.
