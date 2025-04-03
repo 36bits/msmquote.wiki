@@ -8,7 +8,7 @@ Release month: May 2025
 ### Provisional Change Log
 Category|Description
 :-|:-
-Enhancement|Improve summary report.
+Enhancement|Improve summary log messages.
 Bug fix|Fix erroneous symbol truncation.
 Maintenance|Update to Java 21.0.7.
 Maintenance|Update google-api-services-sheets to v4-rev20250211-2.0.0.
