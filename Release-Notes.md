@@ -1,3 +1,24 @@
+# msmquote 4.9.0
+
+## Important Notice
+If upgrading from a release of msmquote prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time.
+
+## Change Log
+Category|Description
+:-|:-
+Enhancement|Improve summary log messages.
+Bug fix|Fix erroneous symbol truncation.
+Maintenance|Update to Java 21.0.7.
+Maintenance|Update google-api-services-sheets to v4-rev20250211-2.0.0.
+Maintenance|Update google-oauth-client-jetty to 1.39.0.
+Maintenance|Update jackson-databind to 2.18.3.
+Maintenance|Update msmcore to 3.0.0.
+Maintenance|Update msmcore bcprov-jdk18on to 1.80.
+Maintenance|Update msmcore jackcess-encrypt to 4.0.3.
+
+## SHA-512 Hash
+`1c487aa46f2462bff6a22b5463abb6f15d727d921b20d76bbf10019efad3cd018f438a7d81e5c179decd114b963d18cc068a95c33920d9b6f67550de6e7d65ec  msmquote-4.9.0.zip`
+
 # msmquote 4.8.1
 Release date: 21 February 2025
 
