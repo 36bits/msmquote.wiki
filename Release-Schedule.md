@@ -1,6 +1,6 @@
 # Overview
 * The intention is to release a major or minor update to **msmquote** every quarter, on or shortly after the first day of the month following the release of the quarterly [OpenJDK 21 update](https://wiki.openjdk.org/display/JDKUpdates/JDK+21u).
-* Patch updates will be released as needed outside of the major/minor release schedule.
+* Hotfix updates will be released as needed outside of the major/minor release schedule.
 
 # Future Releases
 ## msmquote 4.10.0
