@@ -6,7 +6,7 @@ If upgrading from a release of msmquote prior to 4.3.0, a *Quick File Repair* mu
 ## Change Log
 Category|Description
 :-|:-
-Bug fix|Fix "Too Many Requests" response when getting Yahoo Finance API crumb (issue [#25](/36bits/msmquote/issues/25)).
+Fix|"Too Many Requests" response when getting Yahoo Finance API crumb (issue [#25](/36bits/msmquote/issues/25)).
 
 ## SHA-512 Hash
 `28baa057e322d765a4b7b42107f10ef76e73a3529c756e87de4bd1b94ccb34204380d1c1725408ab43d28454cea739825bb6f444afcd1984979facfce775c1e9  msmquote-4.9.1.zip`
@@ -21,7 +21,7 @@ If upgrading from a release of msmquote prior to 4.3.0, a *Quick File Repair* mu
 Category|Description
 :-|:-
 Enhancement|Improve summary log messages.
-Bug fix|Fix erroneous symbol truncation.
+Fix|Erroneous symbol truncation.
 Maintenance|Update to Java 21.0.7.
 Maintenance|Update google-api-services-sheets to v4-rev20250211-2.0.0.
 Maintenance|Update google-oauth-client-jetty to 1.39.0.
@@ -45,8 +45,8 @@ If upgrading from a release of msmquote prior to 4.3.0, a *Quick File Repair* mu
 ## Other Changes and Enhancements
 * None.
 
-## Bug Fixes
-* Fix "Too Many Requests" response from Yahoo Finance API (issue [#20](/36bits/msmquote/issues/20)).
+## Fixes
+* "Too Many Requests" response from Yahoo Finance API (issue [#20](/36bits/msmquote/issues/20)).
 
 ## Maintenance
 * None.
@@ -66,7 +66,7 @@ If upgrading from a release of msmquote prior to 4.3.0, a *Quick File Repair* mu
 ## Other Changes and Enhancements
 * Add support for cryptocurrency quote types in the Yahoo Finance API quote source.
 
-## Bug Fixes
+## Fixes
 * None.
 
 ## Maintenance
@@ -93,7 +93,7 @@ When upgrading msmquote from a version prior to 4.3.0, a *Quick File Repair* mus
 ## Other Changes and Enhancements
 * None.
 
-## Bug Fixes
+## Fixes
 * None.
 
 ## Maintenance
@@ -118,7 +118,7 @@ When upgrading msmquote from a version prior to 4.3.0, a *Quick File Repair* mus
 ## Other Changes and Enhancements
 * None.
 
-## Bug Fixes
+## Fixes
 * None.
 
 ## Maintenance
@@ -143,7 +143,7 @@ When upgrading msmquote from a version prior to 4.3.0, a *Quick File Repair* mus
 ## Other Changes and Enhancements
 * Improve Yahoo cookie check and overall use of exceptions.
 
-## Bug Fixes
+## Fixes
 * None.
 
 ## Maintenance
@@ -168,7 +168,7 @@ When upgrading msmquote from a version prior to 4.3.0, a *Quick File Repair* mus
 ## Other Changes and Enhancements
 * None.
 
-## Bug Fixes
+## Fixes
 * Symbol sizes greater than the Money maximum will now be truncated instead of rejected when using the Yahoo Finance user-generated quote source.
 
 ## Maintenance
@@ -194,7 +194,7 @@ When upgrading msmquote from a version prior to 4.3.0, a *Quick File Repair* mus
 * Handle stale quote data: set the Portfolio *Change* column to 0 when the received quote data is more than 5 days old.
 * Add capability to override automatic quote adjustment for either a currency or a combination of a currency and quote type.
 
-## Bug Fixes
+## Fixes
 * Fix incorrect symbol truncation.
 * Fix issue preventing manual price updates and QIF import or manual entry of buy/sell transactions.
 
@@ -218,7 +218,7 @@ Release date: 20 July 2023
 * Automatic addition of the Yahoo Finance exchange suffix is now supported for all Money country/regions where there is an equivalent Yahoo Finance exchange. See [here](https://github.com/36bits/msmquote/wiki/Usage-Notes#automatic-yahoo-finance-exchange-suffix-addition) for the full list.
 * Automatic detection and adjustment of quotes denominated in minor currency units (1/100ths), eg. pence, cents, etc.
 
-## Bug Fixes
+## Fixes
 * Fix for "Too Many Requests" response to Yahoo Finance API crumb request.
 
 ## Maintenance
@@ -239,7 +239,7 @@ Release date: 26 June 2023
 ## Other Changes and Enhancements
 * None.
 
-## Bug Fixes
+## Fixes
 * Fix distinction between `GBP` and `GBp` currency codes in Yahoo Finance quotes.
 
 ## Maintenance
@@ -257,7 +257,7 @@ Release date: 7 June 2023
 ## Other Changes and Enhancements
 *  Automatic addition of the Yahoo Finance exchange suffix is now supported for these Money country/regions: Netherlands, Italy, Ireland.
 
-## Bug Fixes
+## Fixes
 * None.
 
 ## Maintenance
@@ -275,7 +275,7 @@ Release date: 30 May 2023
 ## Other Changes and Enhancements
 * Add support for the crumb functionality that is now required to access the Yahoo Finance API.
 
-## Bug Fixes
+## Fixes
 * None.
 
 ## Maintenance
@@ -294,7 +294,7 @@ Release date: 9 May 2023
 ## Other Changes and Enhancements
 * Support added for obtaining quote data from multiple Yahoo Finance API base URLs: if an endpoint returns an error response then the next base URL is tried.
 
-## Bug Fixes
+## Fixes
 * None.
 
 ## Maintenance
@@ -317,7 +317,7 @@ Release date: 30 January 2023
 * The Portfolio Manager *Last updated* column now displays the hour and minute of the quote data timestamp (Money 2005 and later versions).
 * If no quote source parameter is supplied on the command line, **msmquote** will now default to using the Yahoo Finance auto-generated quote source.
 
-## Bug Fixes
+## Fixes
 * None.
 
 ## Maintenance
@@ -337,7 +337,7 @@ Release date: 23 October 2022
 ## Other Changes and Enhancements
 * None.
 
-## Bug Fixes
+## Fixes
 * None.
 
 ## Maintenance
@@ -359,7 +359,7 @@ Release date: 22 June 2022
 ## Other Changes and Enhancements
 * Add http request timeout for Yahoo Finance API, configurable in YahooSource properties file.
 
-## Bug Fixes
+## Fixes
 * Fix exchange rates not updating.
 
 ## Maintenance
@@ -381,7 +381,7 @@ Release date: 8 April 2022
 ## Other Changes and Enhancements
 * None.
 
-## Bug Fixes
+## Fixes
 * None.
 
 ## Maintenance
@@ -403,7 +403,7 @@ Release date: 13 January 2022
 ## Other Changes and Enhancements
 * The delimiter character in CSV filenames is now a space rather than an underscore character.
 
-## Bug Fixes
+## Fixes
 * None.
 
 ## Maintenance
@@ -421,7 +421,7 @@ Release date: 18 December 2021
 ## Other Changes and Enhancements
 * None.
 
-## Bug Fixes
+## Fixes
 * None.
 
 ## Maintenance
@@ -439,7 +439,7 @@ Release date: 16 December 2021
 ## Other Changes and Enhancements
 * None.
 
-## Bug Fixes
+## Fixes
 * None.
 
 ## Maintenance
@@ -458,7 +458,7 @@ Release date: 10 December 2021
 ## Other Changes and Enhancements
 * None.
 
-## Bug Fixes
+## Fixes
 * None.
 
 ## Maintenance
@@ -481,7 +481,7 @@ Release date: 10 December 2021
 * Update jackcess to 4.0.1.
 * Update log4j-core to 2.14.1.
 
-## Bug Fixes
+## Fixes
 * None.
 
 # msmquote 3.1.6
@@ -526,13 +526,13 @@ Release date: 17 June 2020
 * The market indices on the Money portfolio status bar can now be made to show the correct values.
 * Summary log messages now include a count of *warnings*.
 
-## Bug Fixes
+## Fixes
 * Volumes for GBp quotes were getting the divisor applied - that should never have happened. Fixed.
 
 # msmquote 3.1.2
 Release date: 4 June 2020
 
-## Bug Fixes
+## Fixes
 * Fix divide-by-zero in CSV update.
 
 # msmquote 3.1.1
@@ -541,7 +541,7 @@ Release date: 28 May 2020
 ## Changes
 * The quote type - `EQUITY`, `BOND`, `MUTUALFUND` or `INDEX` - must now be specified as a part of the filename for quotes updated from a CSV file. 
 
-## Bug Fixes
+## Fixes
 * Indices quoted in GBP were getting the currency divisor applied. This shouldn't have been the case - fixed. 
 * Fix CSV filename parsing and generation of quote date.
 
@@ -594,8 +594,8 @@ Release date: 22 January 2019
 ## Changes
 * Update Jackcess library to 2.2.2.
 
-## Bug Fixes
-* Fix bug causing multiple additions of quotes with the same date.
+## Fixes
+* Fix causing multiple additions of quotes with the same date.
 
 # msmquote 2.0.1-beta
 Release date: 7 January 2019
@@ -604,7 +604,7 @@ Release date: 7 January 2019
 * Update Jackson library to 2.9.8.
 * Update Jackcess library to 2.2.1.
 
-## Bug Fixes
+## Fixes
 * Fix GBP mutual find price calculation.
 
 # msmquote 2.0.0-beta
@@ -623,7 +623,7 @@ Release date: 18 October 2018
 ## Changes
 * Update 52-week high/low data for mutual funds.
 
-## Bug Fixes
+## Fixes
 * Fix dividend yield calculation for non-GBP quotes.
 
 # msmquote 1.0.1-beta
@@ -632,7 +632,7 @@ Release date: 12 October 2018
 ## New Features
 * Add elapsed time log message.
 
-## Bug Fixes
+## Fixes
 * Fix edge case handling of SP table updates, eg. no HSEC in SP table for quote; previous quote is a buy.
 * Fix handling for quote type MUTUALFUND.
 
