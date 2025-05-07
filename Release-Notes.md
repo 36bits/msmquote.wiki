@@ -1,4 +1,5 @@
 # msmquote 4.9.1
+Release date: 6 May 2025
 
 ## Important Notice
 If upgrading from a release of msmquote prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time.
@@ -13,6 +14,7 @@ Fix|"Too Many Requests" response when getting Yahoo Finance API crumb (issue [#2
 
 
 # msmquote 4.9.0
+Release date: 5 May 2025
 
 ## Important Notice
 If upgrading from a release of msmquote prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time.
