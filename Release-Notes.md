@@ -2,12 +2,12 @@
 Release date: 6 May 2025
 
 ## Important Notice
-If upgrading from a release of msmquote prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time.
+If upgrading from a version of msmquote prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time.
 
 ## Change Log
 Category|Description
 :-|:-
-Fix|"Too Many Requests" response when getting Yahoo Finance API crumb (issue [#25](/36bits/msmquote/issues/25)).
+Hotfix|Fix "Too Many Requests" response when getting Yahoo Finance API crumb (issue [#25](/36bits/msmquote/issues/25)).
 
 ## SHA-512 Hash
 `28baa057e322d765a4b7b42107f10ef76e73a3529c756e87de4bd1b94ccb34204380d1c1725408ab43d28454cea739825bb6f444afcd1984979facfce775c1e9  msmquote-4.9.1.zip`
@@ -17,13 +17,13 @@ Fix|"Too Many Requests" response when getting Yahoo Finance API crumb (issue [#2
 Release date: 5 May 2025
 
 ## Important Notice
-If upgrading from a release of msmquote prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time.
+If upgrading from a version of msmquote prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time.
 
 ## Change Log
 Category|Description
 :-|:-
 Enhancement|Improve summary log messages.
-Fix|Erroneous symbol truncation.
+Bugfix|Fix erroneous symbol truncation.
 Maintenance|Update to Java 21.0.7.
 Maintenance|Update google-api-services-sheets to v4-rev20250211-2.0.0.
 Maintenance|Update google-oauth-client-jetty to 1.39.0.
@@ -39,7 +39,7 @@ Maintenance|Update msmcore jackcess-encrypt to 4.0.3.
 Release date: 21 February 2025
 
 ## Important Notice
-If upgrading from a release of msmquote prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time.
+If upgrading from a version of msmquote prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time.
 
 ## New Features
 * None.
@@ -48,7 +48,7 @@ If upgrading from a release of msmquote prior to 4.3.0, a *Quick File Repair* mu
 * None.
 
 ## Fixes
-* "Too Many Requests" response from Yahoo Finance API (issue [#20](/36bits/msmquote/issues/20)).
+* Fix "Too Many Requests" response from Yahoo Finance API (issue [#20](/36bits/msmquote/issues/20)).
 
 ## Maintenance
 * None.
@@ -60,7 +60,7 @@ If upgrading from a release of msmquote prior to 4.3.0, a *Quick File Repair* mu
 Release date: 3 February 2025
 
 ## Important Notice
-If upgrading from a release of msmquote prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time.
+If upgrading from a version of msmquote prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time.
 
 ## New Features
 * None.
