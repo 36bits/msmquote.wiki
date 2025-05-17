@@ -9,6 +9,7 @@ Release month: August 2025
 Category|Description
 :-|:-
 Maintenance|Update to Java 21.0.8.
+Maintenance|Update google-api-services-sheets to v4-rev20250509-2.0.0.
 
 ## msmquote 4.11.0
 Release month: November 2025
