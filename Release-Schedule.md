@@ -8,6 +8,7 @@ Release month: August 2025
 ### Provisional Change Log
 Category|Description
 :-|:-
+Enhancement|Cache Yahoo cookie and API crumb to file.
 Maintenance|Update to Java 21.0.8.
 Maintenance|Update google-api-services-sheets to v4-rev20250509-2.0.0.
 
