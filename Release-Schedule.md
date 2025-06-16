@@ -10,7 +10,8 @@ Category|Description
 :-|:-
 Enhancement|Implement caching of Yahoo cookie and API crumb.
 Maintenance|Update to Java 21.0.8.
-Maintenance|Update google-api-services-sheets to v4-rev20250513-2.0.0.
+Maintenance|Update google-api-services-sheets to v4-rev20250604-2.0.0.
+Maintenance|Update jackson-databind to 2.19.1.
 Maintenance|Update msmcore bcprov-jdk18on to 1.81.
 
 ## msmquote 4.11.0
