@@ -14,7 +14,7 @@ Maintenance|Update google-api-services-sheets to v4-rev20250616-2.0.0.
 Maintenance|Update jackson-databind to 2.19.1.
 Maintenance|Update msmcore to 3.1.0.
 Maintenance|Update msmcore bcprov-jdk18on to 1.81.
-Maintenance|Update msmcore log4j-core to 2.25.0.
+Maintenance|Update msmcore log4j-core to 2.25.1.
 
 ## msmquote 4.11.0
 Release month: November 2025
