@@ -1,3 +1,23 @@
+# msmquote 4.10.0
+Release date: 1 August 2025
+
+## Important Notice
+If upgrading from a version of msmquote prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time.
+
+## Change Log
+Category|Description
+:-|:-
+Enhancement|Implement caching of Yahoo cookie and API crumb.
+Maintenance|Update to Java 21.0.8.
+Maintenance|Update google-api-services-sheets to v4-rev20250616-2.0.0.
+Maintenance|Update jackson-databind to 2.19.1.
+Maintenance|Update msmcore to 3.1.0.
+Maintenance|Update msmcore bcprov-jdk18on to 1.81.
+Maintenance|Update msmcore log4j-core to 2.25.1.
+
+## SHA-512 Hash
+`41e45cee157978dadb9e4760c50ed0e397137c951040480452cc2c7688503ba45ad897288f12d29b167fff0ea7ef8fe0fd05831825efc551181674ae5b617b42  msmquote-4.10.0.zip`
+
 # msmquote 4.9.1
 Release date: 6 May 2025
 
