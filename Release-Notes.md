@@ -1,8 +1,8 @@
+# Important Notice
+If upgrading from a version of **msmquote** prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running version 4.3.0 or a later release for the first time.
+
 # msmquote 4.10.0
 Release date: 1 August 2025
-
-## Important Notice
-If upgrading from a version of msmquote prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time.
 
 ## Change Log
 Category|Description
@@ -21,9 +21,6 @@ Maintenance|Update msmcore log4j-core to 2.25.1.
 # msmquote 4.9.1
 Release date: 6 May 2025
 
-## Important Notice
-If upgrading from a version of msmquote prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time.
-
 ## Change Log
 Category|Description
 :-|:-
@@ -35,9 +32,6 @@ Hotfix|Fix "Too Many Requests" response when getting Yahoo Finance API crumb (is
 
 # msmquote 4.9.0
 Release date: 5 May 2025
-
-## Important Notice
-If upgrading from a version of msmquote prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time.
 
 ## Change Log
 Category|Description
@@ -58,9 +52,6 @@ Maintenance|Update msmcore jackcess-encrypt to 4.0.3.
 # msmquote 4.8.1
 Release date: 21 February 2025
 
-## Important Notice
-If upgrading from a version of msmquote prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time.
-
 ## New Features
 * None.
 
@@ -78,9 +69,6 @@ If upgrading from a version of msmquote prior to 4.3.0, a *Quick File Repair* mu
 
 # msmquote 4.8.0
 Release date: 3 February 2025
-
-## Important Notice
-If upgrading from a version of msmquote prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running this release of msmquote for the first time.
 
 ## New Features
 * None.
@@ -106,9 +94,6 @@ If upgrading from a version of msmquote prior to 4.3.0, a *Quick File Repair* mu
 # msmquote 4.7.0
 Release date: 8 November 2024
 
-## Important Notice
-When upgrading msmquote from a version prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running msmquote for the first time.
-
 ## New Features
 * None.
 
@@ -130,9 +115,6 @@ When upgrading msmquote from a version prior to 4.3.0, a *Quick File Repair* mus
 
 # msmquote 4.6.0
 Release date: 12 August 2024
-
-## Important Notice
-When upgrading msmquote from a version prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running msmquote for the first time.
 
 ## New Features
 * None.
@@ -156,9 +138,6 @@ When upgrading msmquote from a version prior to 4.3.0, a *Quick File Repair* mus
 # msmquote 4.5.0
 Release date: 1 May 2024
 
-## Important Notice
-When upgrading msmquote from a version prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running msmquote for the first time.
-
 ## New Features
 * None.
 
@@ -181,9 +160,6 @@ When upgrading msmquote from a version prior to 4.3.0, a *Quick File Repair* mus
 # msmquote 4.4.0
 Release date: 3 February 2024
 
-## Important Notice
-When upgrading msmquote from a version prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running msmquote for the first time.
-
 ## New Features
 * None.
 
@@ -205,9 +181,6 @@ When upgrading msmquote from a version prior to 4.3.0, a *Quick File Repair* mus
 
 # msmquote 4.3.0
 Release date: 7 November 2023
-
-## Important Notice
-When upgrading msmquote from a version prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running msmquote for the first time.
 
 ## New Features
 * None.
@@ -561,10 +534,10 @@ Release date: 4 June 2020
 Release date: 28 May 2020
 
 ## Changes
-* The quote type - `EQUITY`, `BOND`, `MUTUALFUND` or `INDEX` - must now be specified as a part of the filename for quotes updated from a CSV file. 
+* The quote type - `EQUITY`, `BOND`, `MUTUALFUND` or `INDEX` - must now be specified as a part of the filename for quotes updated from a CSV file.
 
 ## Fixes
-* Indices quoted in GBP were getting the currency divisor applied. This shouldn't have been the case - fixed. 
+* Indices quoted in GBP were getting the currency divisor applied. This shouldn't have been the case - fixed.
 * Fix CSV filename parsing and generation of quote date.
 
 # msmquote 3.1.0
@@ -608,7 +581,7 @@ Release date: 14 June 2019
 ## Changes
 * Update jackcess library to 3.0.1.
 * Update jackson-databind library to 2.9.9.
-* Upgrade log4j-core library to 2.11.2. 
+* Upgrade log4j-core library to 2.11.2.
 
 # msmquote 2.0.2-beta
 Release date: 22 January 2019
