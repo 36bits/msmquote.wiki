@@ -10,4 +10,4 @@ Release month: November 2025
 Category|Description
 :-|:-
 Maintenance|Update to Java 25.
-Maintenance|Update jackson-databind to 2.19.2.
+Maintenance|Update jackson-databind to 2.20.0.
