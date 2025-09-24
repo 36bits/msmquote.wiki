@@ -12,3 +12,4 @@ Category|Description
 Maintenance|Update to Java 25.
 Maintenance|Update jackson-databind to 2.20.0.
 Maintenance|Update msmcore bcprov-jdk18on to 1.82.
+Maintenance|Update msmcore log4j-core to 2.25.2.
