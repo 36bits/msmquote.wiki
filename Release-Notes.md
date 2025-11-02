@@ -1,6 +1,22 @@
 # Important Notice
 If upgrading from a version of **msmquote** prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running version 4.3.0 or a later release for the first time.
 
+# msmquote 4.11.0
+Release date: 2 November 2025
+
+## Change Log
+Category|Description
+:-|:-
+Maintenance|Update to Java 25.0.1.
+Maintenance|Switch JDK to Eclipse Temurin.
+Maintenance|Update jackson-databind to 2.20.0.
+Maintenance|Update msmcore bcprov-jdk18on to 1.82.
+Maintenance|Update msmcore log4j-core to 2.25.2.
+Maintenance|Update msmcore jackcess to 4.0.10.
+
+## SHA-512 Hash
+`deaf9a8ea11646b2382331a8b3ca415638f5432a069f3b74b656a5e1ebc0d030a872874ebe76d9fd34ecbffe3d732dd201fb83f4b1e3a1fc33b9fc1bbf991a50  msmquote-4.11.0.zip`
+
 # msmquote 4.10.0
 Release date: 1 August 2025
 
