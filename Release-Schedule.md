@@ -9,5 +9,6 @@ Release month: February 2026
 ### Provisional Change Log
 Category|Description
 :-|:-
+New feature|Add initial support for MSN quote source
 Maintenance|Update to Java 25.0.2.
 Maintenance|Update jackson-databind to 2.20.1
