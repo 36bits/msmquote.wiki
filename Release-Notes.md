@@ -1,6 +1,23 @@
 # Important Notice
 If upgrading from a version of **msmquote** prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running version 4.3.0 or a later release for the first time.
 
+# msmquote 4.12.0
+Release date: 27 February 2026
+
+## Change Log
+Category|Description
+:-|:-
+New feature|Add support for MSN Money API quote source
+Maintenance|Update to Java 25.0.2
+Maintenance|Update jackson-databind to 2.21.0
+Maintenance|Update google-api-services-sheets to v4-rev20251110-2.0.0
+Maintenance|Update msmcore to 4.0.0
+Maintenance|Update msmcore bcprov-jdk18on to 1.83
+Maintenance|Update msmcore log4j-core to 2.25.3
+
+## SHA-512 Hash
+`b7a637658ac9027dff0ee3dcda7cc20d04aa5981d5c05fbe5bb2f17edadeda01aa01cd65926827a38c0c29233f4cfbcf11acaf26085f52dfee31efb84ba14aa0  msmquote-4.12.0.zip`
+
 # msmquote 4.11.0
 Release date: 2 November 2025
 
@@ -10,6 +27,7 @@ Category|Description
 Maintenance|Update to Java 25.0.1.
 Maintenance|Switch JDK to Eclipse Temurin.
 Maintenance|Update jackson-databind to 2.20.0.
+Maintenance|Update msmcore to 3.2.0.
 Maintenance|Update msmcore bcprov-jdk18on to 1.82.
 Maintenance|Update msmcore log4j-core to 2.25.2.
 Maintenance|Update msmcore jackcess to 4.0.10.

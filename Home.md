@@ -3,6 +3,7 @@
 Quote data can be updated for any security or currency where a quote is available from these supported sources:
 
 * The [Yahoo Finance](https://finance.yahoo.com) quote data API;
+* The [MSN Money](https://www.msn.com/en-gb/money) quote data API;
 * A Google Sheets spreadsheet with quote data provided by the [GOOGLEFINANCE](https://support.google.com/docs/answer/3093281) security information function.
 
 Historical data for a single security can be updated where a quote is available from the following sources:
@@ -14,7 +15,7 @@ Historical data for a single security can be updated where a quote is available 
 # Getting Started
 Download the latest **msmquote** [ZIP archive](/36bits/msmquote/releases) and extract it to a suitable folder on your machine. Then run **msmquote** from the root of the extracted folder using the following command line:
 
-`bin\java -jar msmquote-4.11.0.jar moneyfile.mny password`
+`bin\java -jar msmquote-4.12.0.jar moneyfile.mny password`
 
 Where:
 * `moneyfile.mny` is the Microsoft Money file that you wish to update (the file must not be open in Microsoft Money when **msmquote** is run);
@@ -23,14 +24,19 @@ Where:
 Usage notes:
 * Any parameter that contains a space character must be surrounded by quotation marks.
 
-**msmquote** defaults to using the Yahoo Finance auto-generated quote source. To use other quote sources, add a source parameter to the command line as follows:
+**msmquote** defaults to using the [Yahoo Finance auto-generated URL](/36bits/msmquote/wiki/Yahoo-Finance-Quote-Sources#yahoo-finance-api-with-auto-generated-url(default)) quote source. To use other quote sources, add a source parameter to the command line as follows:
 
-`bin\java -jar msmquote-4.11.0.jar moneyfile.mny password source`
+`bin\java -jar msmquote-4.12.0.jar moneyfile.mny password source`
 
-Where:
-* `source` overrides the default quote source. For full details see the [Yahoo Finance Quote Sources](/36bits/msmquote/wiki/Yahoo-Finance-Quote-Sources) and [Google Sheets Quote Sources](/36bits/msmquote/wiki/Google-Sheets-Quote-Sources) pages.
+Where `source` overrides the default quote source.
+
+See the following pages for full details of how to use the different quote sources:
+* [Yahoo Finance Quote Sources](/36bits/msmquote/wiki/Yahoo-Finance-Quote-Sources)
+* [MSN Money Quote Source](/36bits/msmquote/wiki/MSN-Money-Quote-Source)
+* [Google Sheets Quote Sources](/36bits/msmquote/wiki/Google-Sheets-Quote-Sources)
 
 # News
+- 27 Feb 2026: [msmquote 4.12.0](/36bits/msmquote/releases/tag/v4.12.0) released.
 - 2 Nov 2025: [msmquote 4.11.0](/36bits/msmquote/releases/tag/v4.11.0) released.
 - 1 Aug 2025: [msmquote 4.10.0](/36bits/msmquote/releases/tag/v4.10.0) released.
 - 6 May 2025: [msmquote 4.9.1](/36bits/msmquote/releases/tag/v4.9.1) released.

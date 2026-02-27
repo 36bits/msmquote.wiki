@@ -1,11 +1,11 @@
 # Supported Microsoft Money Versions
-**msmquote** has been tested with the following versions of Microsoft Money:
+msmquote has been tested with the following versions of Microsoft Money:
 * Microsoft Money Plus Sunset (17.0.120.3817);
 * Microsoft Money 2005 (14.0);
 * Microsoft Money 2004 (12.0).
 
 # Exit Codes
-**msmquote** returns the following exit codes:
+msmquote returns the following exit codes:
 * `0` Execution completed successfully;
 * `1` Execution completed with warnings;
 * `2` Execution completed with errors;
@@ -16,17 +16,30 @@ The following quote types and data are supported and updated for the indicated q
 
 ||Price|Open|High|Low|Volume|Day change|52 week high|52 week low|Bid|Ask|Capitalisation|Shares outstanding|PE|Dividend yield|Exchange rate
 -|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
-**Equities**|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|●|●|● ♦|● ♦|● ♦|●
-**ETFs**|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|●|●|● ♦|● ♦|●|●
-**Bonds**|●|●|●|●|●|●|●|●|●|●
-**Indices**|● ♦|● ♦|● ♦|● ♦|● ♦|● ♦|●|●|●|●
-**Mutual funds**|● ♦|||||● ♦|●|●
-**Cryptocurrencies**|●|●|●|●|●|●|●|●|||●|●
-**Currency pairs**|||||||||||||||● ♦
-
-**Key:**  
-● Yahoo Finance  
-♦ Google Finance
+**Yahoo Finance**
+Equities|●|●|●|●|●|●|●|●|●|●|●|●|●|●
+ETFs|●|●|●|●|●|●|●|●|●|●|●|●|●|●
+Bonds|●|●|●|●|●|●|●|●|●|●
+Indices|●|●|●|●|●|●|●|●|●|●
+Mutual funds|●|||||●|●|●
+Cryptocurrencies|●|●|●|●|●|●|●|●|||●|●
+Currency pairs|||||||||||||||●
+**MSN Money**
+Equities|●|●|●|●|●|●|●|●|●|●|●|||●
+ETFs|●|●|●|●|●|●|●|●|●|●|●|||●
+Bonds||||||||||
+Indices|●|●|●|●|●|●|●|●
+Mutual funds|●|||||●|●|●
+Cryptocurrencies|●||●|●|●|●|||||●|●
+Currency pairs|||||||||||||||●
+**Google Finance**
+Equities|●|●|●|●|●|●|●|●|||●|●|●|
+ETFs|●|●|●|●|●|●|●|●|||●|●||
+Bonds||||||||||
+Indices|●|●|●|●|●|●||||
+Mutual funds|●|||||●||
+Cryptocurrencies||||||||||||
+Currency pairs|||||||||||||||●
 
 # Portfolio Status Bar Index Values
 The Money portfolio status bar index values will be shown as *N/A* unless the correct symbols are defined in your Money file. Use the following symbols within your Money file to enable the portfolio status bar index values to be displayed correctly:
@@ -95,7 +108,7 @@ United States|No suffix is added
 UAE|.AE
 Venezuela|.CR
 
-If the automatic addition of the Yahoo Finance exchange suffix is not supported by **msmquote** then you will need to enter the Yahoo Finance symbol yourself into the Money investment symbol field. If the symbol field begins with a Money country prefix in the format `XX:` then you will also need to carry out the steps needed to remove the prefix (instructions provided [here](https://github.com/36bits/msmquote/wiki/Frequently-Asked-Questions#how-do-i-remove-the-money-exchange-prefix-from-an-investment-symbol)) in order to enter the Yahoo Finance symbol.
+If the automatic addition of the Yahoo Finance exchange suffix is not supported by msmquote then you will need to enter the Yahoo Finance symbol yourself into the Money investment symbol field. If the symbol field begins with a Money country prefix in the format `XX:` then you will also need to carry out the steps needed to remove the prefix (instructions provided [here](https://github.com/36bits/msmquote/wiki/Frequently-Asked-Questions#how-do-i-remove-the-money-exchange-prefix-from-an-investment-symbol)) in order to enter the Yahoo Finance symbol.
 
 # Java Runtime Environment
-The **msmquote** ZIP archive includes the Java Runtime Environment (JRE) needed to run **msmquote**.  There is no requirement to install an additional JRE.
+The msmquote ZIP archive includes the Java Runtime Environment (JRE) needed to run msmquote.  There is no requirement to install an additional JRE.

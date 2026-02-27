@@ -4,13 +4,16 @@
 
 # Future Releases
 
-## msmquote 4.12.0
-Release month: February 2026
+## msmquote 4.13.0
+Release month: May 2026
 ### Provisional Change Log
 Category|Description
 :-|:-
-New feature|Add support for MSN API quote source
-Maintenance|Update to Java 25.0.2.
-Maintenance|Update jackson-databind to 2.20.1
-Maintenance|Update google-api-services-sheets to v4-rev20251110-2.0.0
-Maintenance|Update msmcore bcprov-jdk18on to 1.83
+Maintenance|Update to Java 25.0.3
+
+## msmquote 4.14.0
+Release month: August 2026
+### Provisional Change Log
+Category|Description
+:-|:-
+Maintenance|Update to Java 25.0.4

@@ -1,13 +1,13 @@
 # Yahoo Finance API with Auto-Generated URL (Default)
-If the source parameter is omitted or the source parameter below is supplied, then **msmquote** will update quote data using a list of security and currency exchange rate symbols generated automatically from your Money file.
+If the source parameter is omitted or the source parameter below is supplied, then **msmquote** will update quote data using a list of security and currency pair symbols generated automatically from your Money file.
 
-`https://query2.finance.yahoo.com/v7/finance/quote?symbols=`
+`https://query1.finance.yahoo.com/v7/finance/quote?symbols=`
 
 ## Usage Notes
 ### Display a List of the Automatically Generated Symbols
 To display a list of the symbols generated from your Money file **without** updating any quote data, simply append a `?` to the source parameter as follows:
 
-`https://query2.finance.yahoo.com/v7/finance/quote?symbols=?`
+`https://query1.finance.yahoo.com/v7/finance/quote?symbols=?`
 
 ### Automatic Yahoo Finance Symbol Generation
 Where a symbol is found in your Money file that is not in the Yahoo Finance format, **msmquote** will attempt to generate its Yahoo Finance equivalent based on the Money symbol and its associated *Country/Region* value.
@@ -32,7 +32,7 @@ You can define your own list of security and currency exchange rate symbols to u
 
 For example, the following source parameter will update quota data for Walmart Inc., Tesco PLC, Carrefour SA, the FTSE-100 index and the Pound Sterling/Euro exchange rate:
 
-`https://query2.finance.yahoo.com/v7/finance/quote?symbols=WMT,TSCO.L,CA.PA,^FTSE,GBPEUR=X`
+`https://query1.finance.yahoo.com/v7/finance/quote?symbols=WMT,TSCO.L,CA.PA,^FTSE,GBPEUR=X`
 
 Replace the symbols after the `symbols=` statement with those for the securities and currency exchange rates in your Money file that you wish to update. It should be possible to include any symbol for which quote data is available on [Yahoo Finance](https://finance.yahoo.com/). The symbols must match those defined in your Money file.
 
@@ -45,7 +45,7 @@ For example, if your base currency is the Euro then you would use the symbol `EU
 # Historical Data from the Yahoo Finance API
 Update historical quote data for a single security with data retrieved from the Yahoo Finance API. For example, the following source parameter will update one month's worth of quote data for Tesco PLC (symbol `TSCO.L`): 
    
-`https://query2.finance.yahoo.com/v7/finance/chart/TSCO.L?range=1mo&interval=1d&indicators=quote&includeTimestamps=true`
+`https://query1.finance.yahoo.com/v7/finance/chart/TSCO.L?range=1mo&interval=1d&indicators=quote&includeTimestamps=true`
    
 ## Usage Notes
 ### Quote Date Range
