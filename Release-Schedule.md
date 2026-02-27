@@ -10,6 +10,7 @@ Release month: May 2026
 Category|Description
 :-|:-
 Maintenance|Update to Java 25.0.3
+Maintenance|Update jackson-databind to 2.21.1
 
 ## msmquote 4.14.0
 Release month: August 2026
