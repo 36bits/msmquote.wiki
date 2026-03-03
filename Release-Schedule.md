@@ -9,6 +9,7 @@ Release month: May 2026
 ### Provisional Change Log
 Category|Description
 :-|:-
+New feature|Add support for one-to-many quote updates
 Maintenance|Update to Java 25.0.3
 Maintenance|Update jackson-databind to 2.21.1
 
