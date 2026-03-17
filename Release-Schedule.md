@@ -12,6 +12,7 @@ Category|Description
 New feature|Add support for one-to-many quote updates
 Maintenance|Update to Java 25.0.3
 Maintenance|Update jackson-databind to 2.21.1
+Maintenance|Update google-api-services-sheets to v4-rev20260213-2.0.0
 
 ## msmquote 4.14.0
 Release month: August 2026
