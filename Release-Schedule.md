@@ -10,6 +10,7 @@ Release month: August 2026
 Category|Description
 :-|:-
 Maintenance|Update to Java 25.0.4
+Maintenance|Update msmcore log4j-core to 2.26.0
 
 ## msmquote 4.15.0
 Release month: November 2026
