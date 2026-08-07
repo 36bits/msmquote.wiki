@@ -4,18 +4,6 @@
 
 # Future Releases
 
-## msmquote 4.14.0
-Release month: August 2026
-### Provisional Change Log
-Category|Description
-:-|:-
-Maintenance|Update to Java 25.0.4
-Maintenance|Update jackson-databind to 2.22.1
-Maintenance|Update google-api-services-sheets to v4-rev20260610-2.0.0
-Maintenance|Update msmcore log4j-core to 2.26.1
-Maintenance|Update msmcore jackcess to 4.0.11
-Maintenance|Update msmcore bcprov-jdk18on to 1.85
-
 ## msmquote 4.15.0
 Release month: November 2026
 ### Provisional Change Log
