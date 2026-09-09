@@ -18,3 +18,10 @@ Release month: February 2027
 Category|Description
 :-|:-
 Maintenance|Update to Java 25.0.6
+
+## msmquote 4.17.0
+Release month: May 2027
+### Provisional Change Log
+Category|Description
+:-|:-
+Maintenance|Update to Java 25.0.7
