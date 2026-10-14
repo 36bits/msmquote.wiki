@@ -13,7 +13,7 @@ Maintenance|Update to Java 25.0.5
 Maintenance|Update jackson-databind to 2.22.3
 Maintenance|Update google-api-services-sheets to v4-rev20260930-2.0.0
 Maintenance|Update msmcore bcprov-jdk18on to 1.86
-Maintenance|Update msmcore jackcess to 5.0.3
+Maintenance|Update msmcore jackcess to 5.0.4
 Maintenance|Update msmcore jackcess-encrypt to 5.0.2
 
 ## msmquote 4.16.0
