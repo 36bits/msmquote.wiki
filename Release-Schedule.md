@@ -10,6 +10,7 @@ Release month: February 2027
 Category|Description
 :-|:-
 Maintenance|Update to Java 25.0.6
+Maintenance|Update google-api-services-sheets to v4-rev20261019-2.9.2
 
 ## msmquote 4.17.0
 Release month: May 2027
