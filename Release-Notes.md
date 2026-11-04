@@ -1,6 +1,22 @@
 # Important Notice
 If upgrading from a version of **msmquote** prior to 4.3.0, a *Quick File Repair* must be run on your Money file before running version 4.3.0 or a later release for the first time.
 
+# msmquote 4.15.0
+Release date: 4 November 2026
+## Change Log
+Category|Description
+:-|:-
+Maintenance|Update to Java 25.0.5
+Maintenance|Update jackson-databind to 2.22.4
+Maintenance|Update google-api-services-sheets to v4-rev20260930-2.0.0
+Maintenance|Update msmcore to 4.3.0
+Maintenance|Update msmcore bcprov-jdk18on to 1.86
+Maintenance|Update msmcore jackcess to 5.0.4
+Maintenance|Update msmcore jackcess-encrypt to 5.0.2
+
+## SHA-512 Hash
+`25e8b04697a6671561661ad6be4420379f30e8fcec424d7f001837399fee27fe0c3dcbc0fadc1353e90428bafdb4d618f17809a5b67d0307a85141499abc551b  msmquote-4.15.0.zip`
+
 # msmquote 4.14.0
 Release date: 7 August 2026
 
