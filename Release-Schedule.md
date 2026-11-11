@@ -12,6 +12,7 @@ Category|Description
 Maintenance|Update to Java 25.0.6
 Maintenance|Update google-api-services-sheets to v4-rev20261019-2.9.2
 Maintenance|Update jackson-databind to 2.23.0
+Maintenance|Update msmcore bcprov-jdk18on to 1.87
 
 ## msmquote 4.17.0
 Release month: May 2027
