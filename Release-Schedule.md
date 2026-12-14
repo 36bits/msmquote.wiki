@@ -13,7 +13,7 @@ Bugfix|Ignore stock split rows when updating the SP table
 Maintenance|Update to Java 25.0.6
 Maintenance|Update google-api-services-sheets to v4-rev20261202-2.9.3
 Maintenance|Update google-oauth-client-jetty to 1.40.0
-Maintenance|Update jackson-databind to 2.23.0
+Maintenance|Update jackson-databind to 2.23.1
 Maintenance|Update msmcore bcprov-jdk18on to 1.87
 
 ## msmquote 4.17.0
